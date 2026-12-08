@@ -1,0 +1,107 @@
+HTML5 Fundamentals  
+[Date:8/12/2026]
+
+1.What is a Website ?
+=> A website is a collection of related web page that are available on the internet and can be accessed using a web browser.
+
+Example :
+Google
+Youtube 
+Amazon
+FaceBook
+Wikipedia
+
+A website contains information such a text, images , video , links, and other content.
+
+2.What is a web page ?
+=> A web page is a single document on the internet that is displayed in a web browser.
+example:
+Home page
+About page
+Contact page
+Services page
+
+=>A website can contain multiple web pages.
+
+3.What is internet ?
+=>The internet is worldwide network that connects computers and devices to share information and communicate with each other.
+Example :
+Browsing websites
+Sending emails
+Watching videos
+Online shopping
+ 
+4.What is Web Browser ?
+=> A web browser is a software application used to access and view website on the internet.
+Example:
+Google chrome
+Mozilla Firefox
+Microsoft Edge
+Safari
+Opera
+
+Explanation: A browser takes website files and displays theme as a visual web page.
+
+5.What is a web server ?
+=> A web server is a computer or software that stores website files and delivers them to users when they rquest a website.
+
+Example:
+When you open www.google.com, the browser sends a request to google's server, and the server sends the required website content back.
+
+explanatioln: A web server helps websites work and makes their content available to users.
+
+6.How Does a Website Work ?
+=> There are Three basic Steps:
+A user enters a website URL in the browser.
+The Browser sends a request to the web server.
+the server sends the website files, and the browser displays the website.
+
+7.What is a Domain Name ?
+=> A domain name is the unique address of a website on the internet.
+
+Example:
+google.com
+youtube.com
+amazon.com
+=>A domain name helps users access a website without remembering its IP address.
+
+8.What is Web Hosting ?
+=> Web hosting is a services that stores website files on a server and makes the website available on the internet..
+
+Examples of hosting providers:
+Hostinger
+Bluehost
+GoDaddy
+SiteGround
+
+=>Explanation :  to make a website publicly available , we generally need a domain name and web hosting.
+
+9. What is Frontend Development ?
+=> Frontend Development is the process of creating the visible part of a  website that users can see and interact with.
+
+main technologies :
+HTML - Structure
+CSS - Desgin and Styling
+JavaScript-functionality
+
+Example: Navbar,button,images,forms and website layouts.
+
+10.What is backend development ?
+=> Backend development is the process of creating the server-side part of a website that handles data, business logic and database operations.
+
+Main technologies:
+PHP
+Node.js
+Python
+Java
+MySQL
+MongoDB
+example : Login system , resgistration system , saving form data and retrieving information from a database.
+
+11.Difference Between Frontend and Backend 
+=>  Frontend                                        Backend
+  User-facing part                                 server-side part
+  Visible to users                                 Works behind the scenes
+  HTML,CSS,Javascript                              PHP,Node.js,Python
+  Creates website design                           Handless data and logic
+  Works in browser                                 Works on server
