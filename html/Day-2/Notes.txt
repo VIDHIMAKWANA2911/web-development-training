@@ -1,0 +1,236 @@
+[Date : 09/12/2026]
+
+HTML document structure, tags, attributes and elements,
+Headings, paragraphs, links, images, lists and tables
+Forms, input types and built-in validation attributes
+
+
+1.What is HTML?
+=>HTML stands for HyperText Markup language. it is the standard markup language used to create the structure of web pages.
+
+=> HTML creates the structure of a website.
+
+2.What is HTML Document Structure ?
+=> HTML document structure is the basic format used to create an HTML web page. it contains different elements such as DOCTYPE , HTML , HEAD and BODY.
+
+example:
+
+<!DOCTYPE html>  
+<html>
+<head>
+  <title>My first Website</title>
+</head>
+<body>
+  
+  <h1>Welcome to My website</h1>
+  <p> This is my first web page.</p>
+
+</body>
+</html>
+
+Explanation tag:
+<!DOCTYPE html>     =>  Defines the HTML5 document type.
+<html>              =>  Root element of the HTML document.
+<head>              =>  contains page information and metadata.
+<title>             =>  sets the browser tab title.
+<body>              =>  Contains visible website content.
+
+3.What are HTML Tags ?
+=> HTML tags are keywords enclosed in angle brackets that are used to define elements on a web page.
+
+example:
+<h1>Hello World</h1>
+<p>welcome</p>
+
+Types of HTML tags:
+1.Paired Tags: Have Opening and closing tags.
+  example:<p>Hello</p>
+2.Empty Tags : Do not require a closing tag.
+  Example:<br>, <hr> , <img>
+
+4.What are HTML Attribbutes?
+=> HTML attributes provide additional information about HTML elements. They are written inside the opening tag.
+
+example:
+<a href="https://www.google.com">Google</a>
+<img src="image.PNG" alt="My image">
+
+common Attributes:
+Attribute                                  Use
+href                                   Specifies a link URL.
+src                                    Specifies an image or media source.
+alt                                    Provides alternative text for an image.
+id                                     Gives a unique identifier.
+class                                  Groups elements for styling.
+style                                  Adds inline CSS styling.
+title                                  Provides additional information.
+
+5. What are HTML Elements ?
+=> An HTML element consists of an opening tag, content and a closing tag.
+
+example:
+<p>This is my paragraph.</p>
+
+<p> = opning tag
+This is my paragraph. = Content 
+</p> = closing tag
+
+6. What are HTML Heading ?
+=> HTML headings are used to define titles and subtitles on a web page.
+HTML provides six heading tags:
+
+<h1>Main Heading</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</6>
+
+<h1> is the most important heading, and <h6> is the least important.
+
+7. What are HTML paragraphs ?
+=> The HTML paragraph tag <p> is used to display text in paragraph format.
+Example:
+<p>Welcome to our company.</p>
+<p>We provide web development services.</p>
+
+8.What are HTML Links?
+=> HTML links are used to connect one web page to another web page or website.The <a>
+tag is used to create links.
+
+Example: 
+<a href="https://www.google.com">Visit Google</a>
+
+to open a link in a new tab:
+
+<a href="https://www.google.com" target="_blank">
+   visit Google
+</a>
+
+9. What are HTML Images ?
+=> The HTML <img> tag is used to display images on a web page.
+
+Example:
+<img src="company.jpg" alt="Company Image" width="300">
+
+=>Important Attributes:
+src   -  image file location.
+alt   -  alternative text.
+width -  image width.
+height-  image height. 
+
+10. What are HTML Lists ?
+=> HTML lists are used to display information in an organized format.
+There are three main types of lists.
+
+=====> 1.Ordered List [<ol>]
+ => Displays Items with numbers.
+<ol>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+<ol>
+
+=====> 2.Unordered List [<ul>]
+ => Displays items with bullet points.  
+<ul>
+   <li>Web Design</li>
+   <li>Development</li>
+   <li>SEO</li>
+</ul>
+
+=====> 3.Description List [<dl>]
+=> Displays terms and their descriptions.
+<dl>
+  <dt>html</dt>
+  <dd>Used to create web page structure.</dd>
+</dl>
+
+11.What are HTML Tables ?
+=> Html tables are used to display data in rows and columns.
+
+Example:
+<table border="1">
+  <tr>
+      <th>Name</th>
+      <th>Age</th>
+  </tr>
+ <tr>
+      <td>Abc</td>
+      <td>23</td>
+ </tr>
+<table>
+
+important Table Tags:
+
+Tag                          Use
+<table>                    creates a table.
+<tr>                       Creates a table row.
+<th>                       creates a heading cell.
+<td>                       creates a data cell.
+<caption>                  adds a table title.
+
+12.What are HTML forms ?
+=> html forms are used to collect information from users and submit it to a server for processing.
+
+Example:
+<form>
+   <label>Name:</label>
+   <input type="text">
+
+   <label>Email:</label>
+   <input type="email">
+
+   <button type="submit">Submit</button>
+</form>
+
+13.What are HTML input types ?
+=> Html input types define the type of data users can enter into a form.
+
+Important Input types:
+
+Input Type           Use
+  text              Enter name or normal text.
+  email             Enter email address.
+  password          Enter password.
+  number            Enter Numbers.
+  tel               Enter telephone number.
+  date              select a date.
+  radio             Select one option from a group.
+  checkbox          Select multiple options.
+  file              Upload a file.
+  Submit            Submit the form.
+  reset             reset form values.
+  Url               Enter a website URL.
+  time              select a time.
+  hidden            store a value that is not displayed to the user.
+
+14. What are HTML form Validation Attributes ?
+=> HTML form validation attributes are used to check user input before submitting a form.
+
+validation Attributes:
+Attribute                        use
+required                        Makes a field compulsory.
+minlength                       sets minimum text length.
+maxlength                       sets maximum text length.
+min                             sets minimum numeric/date value.
+max                             sets maximum numeric/date value.
+pattern                         defines an input pattern.
+multiple                        allows multiple values or file where supported.
+step                            Defines valid number/date intervals.
+
+Example:
+<form>
+    <label>Name:</label>
+    <input type="text" required minlength="3">
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Age:</label>
+    <input type="number" min="18" max="60">
+
+    <button type="submit">submit</button>
+ 
+</form>
+
