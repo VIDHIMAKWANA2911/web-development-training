@@ -1,0 +1,126 @@
+[Date:10/12/2026]
+
+Semantic HTML: header, footer, nav, main, section, article
+Audio, video, iframes and embedding external content
+SEO-friendly structure and accessibility fundamentals
+
+1.What is Semantic HTML ?
+=> Semantic HTML means using Html tags that clearly describe the meaning and purpose of the content.
+
+2.What is the <header> tag ?
+=> The <header> tag defines the top or introductory section of a webpage.it usually contains a logo,title or navigation.
+
+3.What is the <footer> tag ?
+=> The <footer> tag defines the bottom section of a webpage. it usually contains copyright information, contact details and links.
+
+4.What is the <nav> tag ?
+=>The <nav> tag is used to define the main content of a webpage.
+
+5.What is the <main> tag ?
+=>The <main> tag defines the main content of a webpage. Generally, a webpage should have only one visible <main> element.
+
+6.What is the <section> tag?
+=>The <section> tag is used to group related content together. It usually contains a heading.
+
+7.What is the <article> tag ?
+=>The <article> tag is used for independent and self-contained content , such as blog posts, news articles and reviews.
+
+8.What is the difference between Semantic and Non-Semantic HTML ?
+=> Semantic tags describe the meaning of content.
+=> Non-semantic tags do not describe the meaning of content.
+
+Example:
+Semantic: <header> , <footer> , <article> , <section>
+Non-semantic: <div> , <span>
+
+9.Why do we use Semantic Html ?
+=> we use Semantic HTML to make websites easier to understand, improve accessibility and help serach engines understand webpage content.
+
+10.How do we add audio in HTML ?
+=> we use the <audio> tag to add audio files to a webpage.
+Example :
+<audio controls>
+      <source src="audio.mp3" type="audio/mppeg">
+</audio>
+
+11.What are the attributes of the audio tag ?
+=> Controls - Shows Audio Controls.
+   autoplay - Plays audio automatically (subject to browser restrictions).
+   loop     - Repeats audio.
+   muted    - Mutes audio.
+
+12.How do we add video in Html ?
+=> We use the <video> tag to display video files on a webpage.
+Example : 
+<video width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+13.What are the attributes of the video tag ?
+=> controls - Shows video controls.
+   width    - Sets video width.
+   height   - Sets video height.
+   autoplay - Plays video automatically.
+   loop     - Repeats video.
+   muted    - Mutes video.
+   poster   - Displays an image before the video starts.
+
+14.What is an iframe in HTML ?
+=> An iframe is used to display another webpage or external content inside the current webpage.
+Example :
+<iframe src="https://www.example.com" width="500" height="300" title="Example Website">
+</iframe>
+
+15.What is Embedding external content ?
+=> Embedding means displaying content from another website inside our webpage.
+Example:
+YouTube videos.
+Google Maps.
+External webpages.
+online documents.
+
+16.Which HTML tag is used to embed a YouTube video ?
+=> we use the <iframe> tag to embed a youtube video.
+
+17.What is SEO ?
+=> SEO stands for Serach Engine Optimization. It helps improve a website's visibility in search engine results like Google.
+
+18.What is an SEO-friendly HTML structure ?
+=> An SEO-friendly HTML structure helps search engines understand webpage content.
+
+19.What are important SEO practices in HTML ?
+Use a meaningful page title.
+Use proper heading tags.
+Add a meta description.
+Use image alt text.
+Use meaningful URLs.
+Use Semantic HTML.
+Write useful content.
+
+20.What is a Meta Description ?
+=> A meta description is a short summary of a webpage. it helps serach engines and users understand the page content.
+Example :
+<meta name="description"
+content="We provide professional web development services.">
+
+21.What is the Alt attribute in HTML ?
+=> The alt attribute provides alternative text for an image. it helps screen readers describe images and displays text if an image cannot load.
+Example: 
+<img src="team.jpg" alt="Our company team">
+
+22.What is Accessibility in HTML ?
+=> Accessibility means making websites easy to use for everyone, including people with disabilities.
+
+23.Why is Accessibility important ?
+=> It helps people with disabilities.
+   It improves user experience.
+   it makes websites easier to navigate.
+   it helps screen readers understand content.
+
+24. What are the best practices for Accessibility ?
+=> Use proper heading tags.
+   Add alt text to images.
+   Use labels with form inputs.
+   Use descriptive link text.
+   Use Semantic HTML.
+   Support Keyboard navigation.
