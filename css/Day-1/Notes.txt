@@ -1,0 +1,239 @@
+[Date : 11/12/2026]
+
+CSS syntax and implementation methods: inline, internal and external stylesheets
+Selectors, specificity, inheritance and the cascade
+Colors, backgrounds, typography and web fonts
+
+
+1.What is CSS ?
+=>CSS stands for Cascading Style Sheets.It is used to style and design HTML webpages.
+
+2.Why do we use CSS ?
+=>We use CSS to:
+=>Change text colors.
+=>Add background colors and images.
+=>Change font size and layouts.
+=>Set spacing and layouts.
+=>Make websites attractive.
+
+3.What is CSS Syntax?
+=>CSS syntax consists of a selector,property and value.
+Example :
+h1{
+  color:red;
+  font-size:30px;
+}
+
+h1 = selector
+color = Property
+red = Value
+
+4.What are the three ways to apply CSS ?
+=>1.Inline CSS
+  2.Internal CSS
+  3.External CSS
+
+5.What is inline CSS ?
+=>Inline CSS is written inside an HTML element using the style attribute.
+
+Example:
+<h1 style="color:blue">Hello</h1>
+
+6.What is Internal CSS ?
+=>Internal CSS is written inside the <style> tag in the HTML document's head section.
+Example:
+<style>
+h1{
+  color:green;
+}
+</style>
+
+
+7.What is External CSS ?
+=>External CSS is written in a separate .css file and cconnected to HTML using the <link> tag.
+Example : 
+<link rel="stylesheet" href="style.css">
+
+8.Which CSS method is best and Why ?
+=>External CSS is generally best because it separates HTML and CSS and makes code reusable and easy to maintain.
+
+9.What are CSS Selectors ?
+=> CSS selectors are used to select HTML elements that we want to style.
+
+10.What are the different types of CSS Selectors ? 
+=> Selector : Element
+   Example :  P
+   Meaning : Selects all paragraph elements
+=> Selector : ID
+   Example : #header
+   Meaning : Selects an element by ID
+=> Selector : Class
+   Example : .box
+   Meaning : Selects elements by class
+=> Selector : Universal
+   Example : *
+   Meaning : Selects all elements
+=> Selector: Group
+   Example : h1,p
+   Meaning : Selects multiple elements
+=> Selector : Descendant
+   Example : div p 
+   Meaning : Selects paragraphs inside div
+=> Selector : Child 
+   Example : div>p
+   Meaning : Selects direct child paragraphs
+
+11.What is the difference between ID and Class selectors ?
+=> ID selector uses #.
+   Class selector uses . 
+   An ID Should be unique on a page.
+   A class can be used on multiple elements.
+
+Example :
+</> HTML
+<h1 id="title">Welcome</h1>
+
+<p class="text">Hello</p>
+<p class="text">Welcome</p>
+
+</>CSS
+#title {
+   color:blue;
+}
+
+.text{
+   color:green;
+}
+
+12.What is CSS Specificity ?
+=> Specificity determines which CSS rule gets priority when multiple rules target the same element.
+
+13.What is the CSS Specificity order ?
+=> The general selector priority is :
+   1.inline styles
+   2.ID selectors
+   3.Class, attribute and pseudo-class selectors
+   4.Element and pseudo-element selectors
+
+14.What is CSS Inheritance ?
+=> Inheritance means some CSS properties are passed from a parent element to its child elements.
+Example:
+body {
+  color : red;
+  font-family:Arial;
+}
+Text inside child elements can inherit the color and font.
+
+15.Are all CSS properties inherited ?
+=> No, all CSS properties are not inherited.
+Examples :
+=>inherited : color,font-family
+  Generally not inherited : margin , padding , border
+
+16.What is CSS Cascade ?
+=> CSS Cascade is the process used by browsers to decide which CSS rule should be applied when multiple rules target the same element.
+It considers importance , specificity and source order.
+
+17.What is !important in CSS ?
+=> !important Gives a CSS declaration higher priority in the cascade.
+
+p{
+  color: yellow !important;
+}
+
+it should be used carefully because it can make CSS difficult to maintain.
+
+18. How can we apply colors in CSS ?
+=>  We can apply colors using :
+color names 
+HEX
+RGB
+RGBA
+HSL
+HSLA
+  
+Example:
+h1{
+  color:red;
+}
+
+p{
+ color:#0000ff;
+}
+
+div{
+  background-color: rgb(255,255,0);
+}
+
+19.What is the difference between RGB and RGBA ?
+=> RGB represents Red , Green and Blue.
+   RgBA represents Red , Green , Blue and Alpha(transparency).
+
+20.What are CSS Background Properties ?
+=> Property : background-color
+   Use      : Background color
+=> Property : background-image
+   Use      : Background image
+=> Property : background-repeat
+   Use      : Repeating image control
+=> Property : background-position
+   Use      : Image position
+=> Property : background-size
+   Use      : Images Size
+=> Property : background-attachment
+   Use      : Background Scrolling behavior
+
+21.What is background-size: cover ?
+=> It makes the background image cover the entire element while maintaining its aspect ratio. Some parts of the image may be cropped.
+
+22.What is typography in CSS ?
+=> Typography means controlling the appearance and readability of text on a webpage.
+
+23.What are important CSS Typography properties ?
+=> Property : font-family
+   Use      : Changes font
+=> Property : font-size
+   Use      : Changes text size
+=> Property : font-weight
+   Use      : Controls boldness
+=> Property : font-style
+   Use      : Normal or italic
+=> Property : text-align
+   Use      : Aligns text
+=> Property : text-decoration
+   Use      : Adds underline etc.
+=> Property : line-height
+   Use      : Controls line spacing
+=> Property : text-transform
+   Use      : Uppercase/lowercase
+
+24.What are Web Fonts ?
+=> Web fonts allow developers to use different fonts on websites without depending only on fonts installed on the user's device.
+
+25.What is Google Fonts ?
+=> Google Fonts is a library of fonts that developers can use on websites.
+Examples: Roboto , Poppins, Open Sans and Montserrat.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
