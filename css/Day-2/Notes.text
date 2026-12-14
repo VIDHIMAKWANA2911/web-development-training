@@ -1,0 +1,358 @@
+[Date : 14/12/2006]
+
+CSS box model: content, padding, border and margin
+Display, positioning, overflow and stacking context
+Flexbox and CSS Grid
+
+1.What is the CSS Box Model ?
+=> The CSS Box Model Describe how every HTML element is displayed as a rectangular box on a webpage.
+It consists of four parts:
+1.Content
+2.Padding
+3.Border
+4.Margin
+
+2.What is Content ?
+=>Content is the actual text, Image or other information inside an HTML element.
+Example :
+.box {
+   width:200px;
+   height:100px;
+}
+
+3.What is Padding ?
+=>Padding is the space between the content and the border of an element.
+Example :
+.box{
+  padding : 20px;
+}
+
+4.What is Border ?
+=>Border is the line surrounding the padding and content of an element.
+Example : 
+.box{
+   border : 2px solid black;
+}
+
+5.What is Margin ?
+=>Margin is the space outside the border of an element.it creates distance between elements.
+Example :
+.box {
+   margin:20px;
+}
+
+6. What is the difference between Padding and Margin ?
+=> Padding :
+ * Inner spacing
+ * Space inside the border
+ * Background color extends into padding
+=> Margin  :
+ * Outer spacing
+ * Space outside the border
+ * Background does not extend into margin
+
+7. What is Box Sizing ?
+=> The box-sizing property controls how the total width and height of an element are calculated.
+There are two common values:
+1.Content-box
+=> Default value. Width and height apply to content only , padding and border are added separately.
+2.Border-box
+=> width and height include content , padding and border.
+Example:
+*{
+  box-sizing : border-box;
+}
+
+8.How do we calculate the total width of a box ?
+=> with the default content-box model :
+Total width = Content width + left padding + Right padding + left border + right border + left margin + right margin.
+
+Example : 
+Content = 200px
+Padding = 20px on each side
+Border  = 2px on each side
+Margin  = 10px on each side
+
+Total width = 200 + 40 + 4 + 20 = 264px
+
+9.What is the CSS Display Property ? 
+=> The display property defines how an HTML element is displayed on a webpage.
+=> Types of Display Properties :  
+      1.block
+      => Starts on a new line.
+      => Takes the available width by default.
+      => Example : <div> , <p> , <h1> .
+         div {
+            display : block;     
+         }  
+      
+       2.Inline
+       => Does not start on a new line.
+       => Takes only the requires width.
+       => Width and height generally do not apply.
+       => Example : <span> , <a>
+          span {
+             display:inline;
+          }
+        
+       3.Inline-Block
+       => Stays on the same line when space is available.
+       => Width and height can be set.
+       => Example : 
+          .box{
+             display:inline-block;
+             width : 150px;
+             height : 100px;
+          }
+       
+       4.None
+       => Hides the element.
+       => Element does not take up layout space.
+       => Example :
+            .box{
+               display : none ; 
+             } 
+        
+       5.Flex
+       => Used to arrange items in a flexible layout.
+       => Example : 
+          .container {
+              display: flex;
+            }
+       
+       6.grid 
+       => Used to Create rows and columns.
+       => .container {
+             display : grid ;
+           }
+
+10.What is CSS Positioning ?
+=> The position property controls how an element is placed on a webpage.
+Types of Positioning
+1.Static
+=>Default position. Element follows normal document flow.
+.box {
+   position : static;
+}
+
+2.Relative 
+=>Element moves relative to its normal position.
+.box {
+   position : relative;
+   top      : 20px;
+   left     : 10px ;
+}
+
+3.Absolute
+=>Element is positioned relative to its nearest positioned ancestor.If none exists, it uses the initial containing block.
+.parent {
+   position : relative;
+}
+.child {
+   position : absolute;
+   top      : 10px;
+   right    : 10px;
+}
+
+4.Fixed 
+=>Element stays in the same position relative ti the viewport, even when the page scrolls.
+Example:
+.header {
+   position:fixed;
+   top : 0;
+   width : 100%;
+}
+
+5. Sticky
+=>Element behaves like a normal element until it reaches a specified scroll position, then sticks.
+Example:
+.header {
+   position : sticky;
+   top      :0;
+}
+
+11. What is the difference between Fixed and sticky ?
+=> Fixed 
+  * Stays fixed relative to viewport
+  * Removed from normal document flow
+  * Does not need a scroll threshold to stay fixed 
+=> Sticky 
+ * Sticks after reaching a scroll point
+ * starts in normal document flow
+ * Needs an offset like top : 0 
+
+12. What is CSS OverFlow ?
+=> The overflow property controls what happens when content is larger than its container.
+=> Types of Overflow
+   1.Visible
+   => Default value. Extra content remains visible.
+   example:
+   .box {
+      overflow : visible;
+    } 
+    
+   2.Hidden
+   => Extra content is clipped.
+   example:
+   .box {
+       overflow: hidden;
+    }
+
+    3.Scroll
+    => Adds scrollbars so extra content can be accessed.
+    example:
+    .box{
+       overflow:scroll;
+     }
+
+    4.Auto 
+    => Adds scrollbars only when needed.
+    example :
+    .box {
+        overflow : auto ;
+     } 
+
+13. What is Z-index ?
+=> The z-index property controls the stacking order of overlapping elements.
+   example :
+   .box1 {
+      position : relative;
+      z-index : 1;
+    }
+    .box2 {
+       position : relative;
+       z-index : 2 ; 
+    }
+
+14. What is Stcking Context ?
+=> A stacking context is a group of elements that are stacked independently from elements outside that context.
+
+A stacking context can be created by properties such as:
+=> position : relative with a non-auto z-index
+=> position : fixed or sticky
+=> opacity less than 1
+=> Transform other than more
+
+important: A child element's high z-index cannot escape its parent's stacking context.
+
+15. What is CSS flexbox ?
+=> Flexbox is a one-dimensional css layout system used to arrange item in a row or column.
+Example: 
+.container{
+   display : flex;
+}
+
+16. What are the important flexbox properties ?
+=> Flex Container Properties
+Property : display : flex
+Use      : Creates flex container
+Property : flex-direction
+Use      : Sets row or column direction
+Property : justify-content
+Use      : Aligns items on main axis
+Property : align-items
+Use      : Aligns items on cross axis
+Property : flex-wrap
+Use      : Allows items to wrap
+Property : gap
+Use      : Adds space between items
+
+Example :
+.container {
+    display : flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items: center;
+    gap : 20px ;
+}
+
+=> Flex Item Properties
+Property : flex-grow
+Use      : Controls how items grow
+Property : flex-shrink
+Use      : Controls how items shrink
+Property : flex-basis
+Use      : Sets initial item size
+Property : align-self
+Use      : Aligns an individual item
+Property : order
+Use      : Changes visual order
+
+17.What is justify Content ?
+=> justify-content aligns flex items along the main axis.
+Common values : 
+flex-start
+flex-end
+center
+space-between
+space-around
+space-evenly
+Example :
+.container {
+   display : flex;
+   justify-content: space-between;
+}
+
+18.What is align Items ?
+=> align-items aligns flex items along the cross axis.
+Common values:
+stretch
+flex-start
+flex-end
+center
+baseline
+Example :
+ .container {
+   display : flex;
+   align-items: center;
+}
+
+19.What is CSS grid ? 
+=> CSS Grid is a two-dimensional layout system used to arrange elements in rows and columns.
+example :
+.container{
+   display : grid;
+   grid-template-columns : 1fr 1fr 1fr ;
+   gap : 20px;
+}
+
+20.What are important CSS Grid properties ?
+=> Property : display : grid
+   Use      : Creates grid  container
+   Property : grid-template-columns
+   Use      : Defines columns
+   Property : grid-template-rows
+   Use      : Defines Rows
+   Property : gap
+   Use      : Adds space between grid items
+   Property : grid-column
+   Use      : Controls column placement or span
+   Property : grid-row
+   Use      : Controls row placement or span
+   Property : justify-items
+   Use      : Aligns items horizontally in cells
+   Property : align-items
+   Use      : Aligns items vertically in cells
+
+21.What is the difference between flexbox and gris ?
+=> Flexbox :
+   one-dimensional
+   Row or Column
+   Best for navigation menus
+   Content-focused layout
+=> CSS Grid :
+   Two-dimensional
+   Rows and Columns
+   Best for page layouts
+   layout-focused design
+
+22. What is the difference between fr and px in CSS grid ?
+=> px sets a fixed size.
+=> fr represents a fraction of the available space in the grid container.
+Example :
+.container {
+   display : grid ;
+   grid-template-columns: 1fr 2fr 1fr;
+}
+
+
