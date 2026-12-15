@@ -201,7 +201,60 @@ body {
     font-size: 18px;
 }
 
+.services {
+    padding:80px 7%;
+    text-align: center;
+    background-color: #F7F4EF;
+}
 
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background-color: #EDE6DC;
+    padding: 35px 25px;
+    border: 1px solid #DED1C1;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow:0 8px 20px rgba(41,37,33,0.12);
+}
+.service-card h3 {
+    font-size:21px;
+    color: #A47747;
+    margin-bottom: 15px;
+}
+.service-card p {
+    color: #71675E;
+    font-size: 15px;
+}
+.contact {
+    padding: 75px 20px;
+    text-align: center;
+    background-color: #292521;
+    color: white;
+}
+.contact h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.contact p:not(.tagline) {
+    color: #D5CCC2;
+    margin-bottom: 25px;
+}
+.contact .btn {
+    background-color: #C49A6C;
+    color: #191715;
+}
+.contact .btn:hover {
+    background-color: white;
+}
 
 .footer {
     background-color: #191715;
@@ -227,3 +280,97 @@ body {
     padding-top: 15px;
 }
 
+
+@media (max-width:992px) {
+    .header {
+        padding: 20px 4%;
+    }
+    .navbar{
+        gap: 18px;
+    }
+    .hero{
+        padding: 50px 5%;
+        gap:30px;
+    }
+    .hero-content h1 {
+        font-size: 38px;
+    }
+    .about {
+        padding: 60px 5%;
+        gap:35px;
+    }
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .service-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width:576px) {
+    .header {
+        flex-direction:column;
+        gap :15px;
+        padding: 20px;
+    }
+    .logo{
+        font-size: 24px;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    .navbar a {
+        font-size: 14px;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .hero-description {
+        font-size: 15px;
+    }
+    .hero-image img{
+        height: 260px;
+    }
+    .about {
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    .about-image img {
+        height: 280px;
+    }
+    .about-content h2 {
+        font-size: 29px;
+    }
+    .gallery {
+        padding: 50px 20px;
+    }
+
+    .gallery h2,
+    .services h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+    .gallery-item img {
+        height: 250px;
+    }
+    .services {
+        padding: 50px 20px;
+    }
+    .service-container {
+         grid-template-columns: 1fr;
+    }
+    .contact {
+        padding: 55px 20px;
+    }
+}
