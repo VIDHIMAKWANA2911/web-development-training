@@ -1,0 +1,221 @@
+[Date : 15/12/2026]
+
+Pseudo-classes, pseudo-elements, transitions and transforms
+Responsive design, media queries and relative units
+Bootstrap fundamentals and browser developer tools
+
+1.What is a Pseudo-class in CSS ?
+=> A pseudo-class is used to define the special state of an HTML element.
+
+2.What is the syntax of a Pseudo-class ?
+=> selector:pseudo-class {
+     property: value;
+   }
+
+3.What are the common Pseudo-classes in CSS ?
+=> :hover - Applies style when the mouse moves over an element.
+   :active - Applies style when an element is clicked.
+   :focus - Applies style when an element gets focus.
+   :first-child - Selects the first child element.
+   :last-child - Selects the last child element.
+   :nth-child() - Selects a specific child element.
+   :not - Selects elements that do not match a selector.
+   :checked - Selects checked input elements.
+
+4.What is the difference between  :hover and :focus ?
+=> :hover works when the mouse pointer moves over an elements.
+   :focus works when an element receives focus , such as clicking or tabbing into an input.
+
+5.What is a Pseudo-element in CSS ?
+=>A Pseudo-element is used to style a specific part of an HTML element.
+
+6.What is the syntax of a Pseudo-element ?
+=> selector::pseudo-element {
+       property: value;
+   }
+
+7.What are the common Pseudo-elements?
+=> Pseudo-element - ::before
+   Use            - Adds content before an element's content.
+   Pseudo-element - ::after
+   Use            - Adds content after an element's content.
+   Pseudo-element - ::first-letter
+   Use            - Styles the first letter.
+   Pseudo-element - ::first-line
+   Use            - Styles the first line.
+   Pseudo-element - ::selection
+   Use            - Styles selected text.
+   Pseudo-element - ::placeholder
+   Use            - Styles placeholder text.
+
+8.What is the difference between Pseudo-class and Pseudo-element ?
+=> Pseudo-class uses a single colon : and defines the state of an element.
+=> Pseudo-element uses double colons :: and styles a specific part of an element.
+Example :
+button:hover {
+   color :red;
+}
+p::first-letter {
+   color : brown;
+}
+
+9.What is a CSS Transition ?
+=> CSS transition are used to create smooth changes between CSS property values.
+
+10.What are the properties of CSS transition ?
+=> transition-property - Specifies which property will change.
+   transition-duration - Specifies how long the transition takes.
+   transition-timing-function - Controls the speed of the transition.
+   transition-delay - Specifies when the transition starts.
+
+11.Give an example of CSS transition.
+=> button {
+      background-color : brown;
+      transition : background-color 0.5s ease;
+   }
+   
+   button:hover {
+      background-color : blue;
+   }
+
+12.What is transition-duration ?
+=> It defines how much time a transition takes to complete.
+Example : transition-duration : 1s;
+
+13.What are the types of CSS transform ?
+=> Function : translate()
+   Use      : Moves an element
+   Function : rotate()
+   Use      : Rotates an element
+   Function : scale()
+   Use      : Changes the size of an element.
+   Function : skew()
+   Use      : Skews an element.
+
+14.What is CSS Transform ?
+=> CSS transform is used to move , rotate , scale or skew an element.
+
+15.What is the difference between transition and transform ?
+=> Transition creates smooth changes between CSS property values.
+   Transform changes the position, size, rotation or shape of an element.
+
+16. What is Responsive Web Design ?
+=>  Responsive web Design makes a website look good on different screen sizes, such as mobile , tablet and desktop.
+
+17.Why is responsive design important ?
+=> It improves user experience and makes website accessible on different devices.
+
+18.What are the main techniques used in Responsive Design ?
+=> - Media Queries
+- Flexible Layouts
+- CSS Grid
+- Flexbox
+- Relative Units
+- Responsive Images
+
+19.What is a Media Query in CSS ?
+=> Media queries are used to apply different CSS styles based on screen size or device characteristics.
+
+20.What is the syntax of a Media Query ?
+=> @media (max-width: 768px) {
+      .container {
+         flex-direction: column;
+      }
+   }
+
+21. What is the difference between min-width and max-width ?
+=> min-width applies styles when the screen width is at least the specified size.
+- max-width applies styles when the screen width is at most the specified size.
+
+22. What are common screen breakpoints ?
+=> Device	Common Breakpoint
+   Mobile	     576px
+   Tablet	     768px
+   Laptop	     992px
+  Desktop	    1200px
+=> These are common Bootstarp breakpoints; custom responsive designs can use different values.
+
+23. What are Relative Units in CSS ?
+=>  Relative units are CSS units whose values depend on another size or the viewport.
+
+24. What are the common Relative Units ?
+=>  Unit : %
+    Meaning : Relative to the parent element's size.
+    Unit : em 
+    Meaning : Relative to the current element's font size (for font-size , relative to parent.)
+    Unit : rem 
+    Meaning : Relative to the root element's font size.
+    Unit : vw 
+    Meaning : 1% of viewport width.
+    Unit : vh
+    Meaning : 1% of viewport height.
+
+25.What is the difference between px and rem ?
+=> px is a fixed CSS unit.
+=> rem is relative to the root HTML font size.
+
+26.What is Bootstrap ?
+=> Bootstrap is a popular CSS framework used to create responsive and mobile-friendly websites quickly.
+
+27.What are the advantages of Bootstrap ? 
+=> - Saves development time.
+- Provides ready-made components.
+- Supports responsive design.
+- Provides a grid system.
+- Easy to use.
+
+28. What is the Bootstrap Grid System?
+=>  Bootstrap Grid System is used to create responsive layouts using rows and columns.
+
+29. What are the main Bootstrap Grid classes ?
+=> class : .container
+   Use   : creates a responsive container.
+   class : .row
+   Use   : creates a row.
+   class : .col 
+   Use   : Create a column.
+   class : .col-md-6
+   Use   : Takes 6 of 12 columns on medium screens and larger.
+   class : .col-lg-4
+   Use   : Takes 4 of 12 columns on large screens and larger.
+
+30.What are Bootstrap Components ?
+=> Bootstrap components are ready-made UI elements used to build websites.
+Example : 
+-Navbar
+-Buttons
+-cards
+-Forms
+-Modals
+-Alerts
+-Dropdown
+
+31.What are Browser Developer Tools ?
+=> Browser Developer Tools are used to inspect , debug and test websites.
+
+32. How can we open Developer Tools in Chrome ?
+=> Press F12.
+=> Press ctrl + shift + I.
+=> Right-click on a webpage and select inspect.
+
+33.What are the main tabs in Developer Tools ?
+=> Tab	             Use
+Elements	Inspect HTML and CSS.
+Console	        Check JavaScript errors.
+Network	        Check network requests and files.
+Sources	        View website source files.
+Application	Inspect storage, cookies and website data.
+
+34.What is the use of the Elements tab ?
+=> The Elements tab is used to inspect and temporarily edit HTML and CSS.
+
+35. What is the use of the Console tab ?
+=> The Console tab is used to view javascript errors, warnings and messages.
+
+36. What is the use of the Network tab ?
+=> The Network tab is used to monitor network requests , loading time and file resources.
+
+
+
+
+
