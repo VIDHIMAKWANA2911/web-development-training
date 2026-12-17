@@ -1,0 +1,109 @@
+/* 17/12/2026 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #151515;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    width: 425px;
+    max-width: 95%;
+    background: #242424;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+}
+
+.calculator h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 30px;
+}
+
+#display {
+    width: 100%;
+    height: 90px;
+    border: none;
+    outline: none;
+    background: #333333;
+    color: white;
+    text-align: right;
+    font-size: 35px;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+.buttons button {
+    width: 100%;
+    min-width: 0;
+    height: 65px;
+    border: none;
+    border-radius: 12px;
+    background: #3a3a3a;
+    color: white;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background: #555;
+    transform: translateY(-3px);
+}
+
+.buttons .operator {
+    background: #bd713d;
+}
+
+.buttons .operator:hover {
+    background: #d8874e;
+}
+
+.buttons .clear {
+    background: #b84040;
+}
+
+.buttons .delete {
+    background: #555;
+}
+
+.buttons .equal {
+    background: #d8874e;
+}
+
+.buttons .equal:hover {
+    background: #f09a5c;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        height: 55px;
+        font-size: 18px;
+    }
+}

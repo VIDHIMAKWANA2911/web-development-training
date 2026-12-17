@@ -1,0 +1,270 @@
+[Date : 17/12/2026]
+
+JavaScript fundamentals, variables (let, const), data types and operators
+Conditional statements and loops
+
+1.What is JavaScript ?
+=>JavaScript is a programming language used to make website interactive and dynamic. It helps developers add functionality to web pages.
+
+2.Why is javascript used ?
+=>JavaScript is used to:
+Make websites interactive.
+Validation froms.
+Create animations.
+Handle button clicks.
+Develop web applications.
+
+3.What are the features of javascript ?
+=>Lightweight programming language.
+=>Easy to learn.
+=>Dynamically typed language.
+=>Supports object-oriented programming
+=>Runs in web browsers.
+=>Used for frontend and backend development.
+
+4.What is the difference between HTML,CSS and JavaScript ?
+=>HTML : Creates structure , content
+=>CSS  : Adds styling , Design
+=>JavaScript : Adds functionality , Interaction
+
+5.Where is javascript used ?
+=> JavaScript is used in frontend development, backend development , web applications , mobile applications and game development.
+
+6.What is a variable in javascript ?
+=>A variable is a container used to store data or information in a program.
+
+7.How many types of variables are available in javascript ?
+=>JavaScript provides three variable declaration keywords:
+   1.var
+   2.let
+   3.const
+
+8.What is var ?
+=>var is used to declare variables.it can be redeclared and updated.it is function-scoped.
+
+9.What is let ?
+=>let is used to declare variables.it can be updated but cannot be redeclared in the same scope.it is block-scoped.
+
+10.What is const ?
+=>Const is used to declare variables whose references cannot be reassigned.It cannot be redeclared or reassigned in the same scope.
+
+11.What is the difference between var, let and const ?
+=> var : can redeclare
+       : can update
+       : function scope
+=> let : Cannot redeclare
+       : Can update
+       : Block scope
+=> const: cannot redeclare
+        : Cannot reassign
+        : Block scope
+
+12.What are data types in javascript ?
+=> Data types define the type of value stored in a variable,such ass numbers, text and true or false values.
+
+13.How many types of data types are available in javascript ?
+=> JavaScript has two main categories :
+   1. Primitive Data types.
+   2. Non-Primmitive Data types.
+
+14.What are primitive data types ?
+=> Primitive data types store single values.
+
+There are seven primitive data types:
+1.string
+2.Number
+3.Boolean
+4.Undefined
+5.Null
+6.BigInt
+7.symbol
+
+15.What are non-primitive data types ?
+=> Non-primitive data types are used to store complex data and collections.
+Examples:
+Object
+Array
+Function
+
+16.What is the difference between undefined and null ?
+=> undefined means a variable has been declared but no value has been assigned.
+=> Null means an empty or intentionally absent value.
+
+17.What are operators in javaScript ?
+=> Operators are special symbols used to perform operations on variables and values.
+
+18.What are the types of operators in javascript ?
+=> 1.Arithmetic Operators
+   2.Assignment Operators
+   3.Comparison Operators
+   4.logical Operators
+   5.Bitwise Operators
+   6.String Operators
+   7.Ternary Operator
+
+19.What are arithmetic operators ?
+=> Arithmetic operators are used to perform mathematical calculations.
+Example : + , - , * , / , % , ** , ++ , -- .
+
+20.What are comparison operators ?
+=> Comparison operators are used to compare two values and return true or false.
+Example : == , === , != , !== , > , < , >= , <= .
+
+21.What is the difference between == and === ?
+=> == compares values after type conversion when necessary.
+=> === compares both value and data type without type conversion.
+
+22.What are logical operators ?
+=> Logical operators are used to combine multiple conditions.
+   && - AND
+   || - OR
+   !  - NOT
+
+23.What are conditional statements ?
+=> Conditional statements are used to execute different blocks of code based on specified conditions.
+
+24.What are the types of conditional statements in javascript ?
+=> 1.if statement
+   2.if-else statement
+   3.if-else-if statement
+   4.switch statement
+
+25.What is an if statement ?
+=> The if statement executes a block of code when the given condition is true.
+
+26.What is an if-else statement ?
+=> The if-else statement executes one block when the condition is true and another block when the condition is false.
+
+27.What is an if-else-if statement ?
+=> it is used to check multiple condition one by one and execute the matching block of code.
+
+28.What is a switch statement ?
+=> A switch statement is used to ececute different blocks of code based on different cases.
+
+29.What is the use of break in switch ?
+=>The break statement stops the execution of a switch case and exits the switch block.
+
+30.What is the default statement ?
+=> The default statement executes when none of the switch cases match.
+
+31.What is a loop in javascript ?
+=> A loop is used to execute a block of code repeatedly until a specified condition becomes false.
+
+32.What are the types of loops in javascript ?
+=> 1.for loop
+   2.while loop
+   3.do-while loop
+   4.for...of loop
+   5.for...in loop
+
+33.What is a for loop ?
+=>A for loop is used to execute code repeatedly when the number of iterations is known.
+
+34.What is a while loop ?
+=>A while loop executes a block of code as long as the given condition is true.
+
+35.What is a do-while loop ?
+=>A do-while loop executes the code at least once before checking the condition.
+
+36.What is the difference between while and do-while loops ?
+=> While loop : Checks condition first
+              : may execute zero times
+              : Entry-controlled loop
+=> do-while loop : executes code first
+                 : executes at least once
+                 : Exit-controlled loop
+
+37.What is a for...of loop ?
+=> A for...of loop is used to iterate over the values of an array or other iterable objects.
+
+38.What is a for...in loop ?
+=> A for...in loop is used to iterate over the keys or properties of an object.
+
+39.what is the difference between break and continue ?
+=>Break Stops the entire loop.
+=>Continue skips the current iteration and moves to the next iteration.
+
+40.what is String ?
+=> A string is a collection of characters or text.
+Example :
+let name = "vidhi";
+
+41.What is a Number ?
+=> A number is used to store numeric values.
+Example :
+let age = 22;
+let price = 99.30;
+
+42.What is a Boolean ?
+=> Boolean has only two values : true and false.
+Example:
+let isStudent = true ; 
+
+43.What is Undefined ?
+=> Undefined mans a variable has been declared but no value has been assigned.
+Example:
+let name;
+
+44.What is null ?
+=> Null means an intentionally empty value.
+Example :
+let data = null;
+
+45.What is the typeof operator ?
+=> typeof is used to check the data type of a value.
+example :
+console.log(typeof "hello"); //string
+console.log(typeof 25) // number
+
+46.What is an operator in javascript ?
+=>An operator is a symbol used to perform operations on values and variables.
+
+47.What are comparison operators ?
+=>Comparison operators compare two values and return true or false.
+
+48.What is the difference between == and === ?
+=> == checks values after type conversion when needed.
+=> === checks both value and data type without type conversion.
+example :
+5 == "5" // true
+5 === "5" // false
+
+49.What is a switch statement ?
+=> A switch statement is used to execute different blocks based on different values.
+example :
+let day = 1;
+switch (day) {
+    case 1 :
+       console.log("Monday");
+       break;
+    
+    case 2 :
+       console.log("Tuesday");
+       break;
+
+    default:
+       console.log("Invalid day");
+}
+
+50.Is JavaScript case-sensitive ?
+=> Yes , JavaScript is case-sensitive.
+Example : name and Name are different variables.
+
+51.Where can we write javascript ?
+=> We can write JavaScript in :
+   - inline JavaScript
+   - Internal JavaScript
+   - External JavaScript
+
+52. How do we print output in javaScript ?
+=> We can use console.log().
+Example :
+console.log("Hello World");
+
+53.How do we add JavaScript to HTML ?
+=> We use the <script> tag.
+
+54.What is a comment in JavaScript ?
+=>A comment is a line of code that is ignored by JavaScript.
+Example :
+// This is a single-line comment
