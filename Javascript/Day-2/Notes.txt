@@ -1,0 +1,279 @@
+[18/12/2026]
+Functions, parameters, return values and arrow functions
+Arrays, objects and common array methods
+
+1.What is a function ?
+=>A function is a block of reusable code that performs a specific task.
+
+2.Why do we use functions ?
+=>to reuse code.
+=>to avoid code repetition.
+=>to make code easy to understand.
+=>to organize the program.
+
+3.How do we create a function ?
+=>We use the function keyword.
+Example :
+function greet() {
+   console.log("Hello World");
+}
+
+greet();
+
+4.What is a function call ?
+=> A function call means executing a function by using its name followed by parenthses.
+Example :
+greet();
+
+5.What is a function declaration ?
+=>A function declaration defines a function using the function keyword.
+Example : 
+function add() {
+   console.log(10+20);
+}
+
+6.What are parameters ?
+=>Parameters are varibles written inside the function definition to receive values.
+Example :
+function greet (name) {
+   console.log("Hello" + name);
+}
+greet("world");
+=>name is a parameter.
+
+7.What are argument ?
+=>Argument are actual values passed to a function when it is called.
+Example :
+greet("hello");
+=>hello is an argument.
+
+8.What is the difference between parameters and arguments ?
+=>Parameters : Variables in function definition
+             : receive values
+             : Example : name
+=>Arguments  : Actual values passed to function 
+             : Provide values
+             : Example : "hello"
+
+9.Can a function have multiple parameters ?
+=> Yes, a function can have multiple parameters.
+Example : function add(a,b) {
+             console.log(a+b);
+          }
+          add(10,20);
+//Output:30
+
+10.What happens if we do not pass an argument ?
+=>If no value is passed and no default value is defined , the parameter gets undefined.
+Example :
+function greet(name){
+   console.log(name);
+} 
+greet();
+//output : undefined
+
+11.What is a default parameter ?
+=>A default parameter provides a default value when no argument is passed.
+Example :
+function greet(name = "Guest") {
+  console.log("Hello" + name);
+}
+greet();
+//output: Hello Guest
+
+12.What is a rest parameter ?
+=> A rest parameter collects multiple arguments into a single array using (...)
+Example :
+function add(...numbers){
+  console.log(numbers);
+}
+add(10,20,30,40);
+//Output : [10,20,30,40]
+
+13.What is a callback function ?
+=> A callback function passed as an argument to another function.
+Example :
+function greet(name){
+  console.log("Hello" + name);
+}
+function display(callback) {
+  callback("vidhi");
+}
+display(greet);
+
+14.What is a higher-order function ?
+=>A high -order function is a function that takes another function as an argument or returns another function.
+
+15.What is a closure ?
+=>A closure is a Function that remembers variables from its outer function , even after the outer function has finished executing.
+Example:
+function outer() {
+    let count = 10;
+     function inner() {
+       console.log(count);
+   }
+     inner();
+}
+outer();
+//Output : 10
+
+16.What is a return statement ?
+=> The return statement sends a value back from a function.
+Example :
+function add(){
+   return 10 + 20;
+}
+console.log(add());
+//Output : 30 
+
+17.Why do we use return ?
+=> We use return to get the result from a function and use it somewhere else.
+
+18.What happens after a return statement ?
+=> the function stops executing when it reaches the return statement.
+
+19.What is the difference between return and console.log() ?
+=> return : Sends value back 
+          : Can be stored in a variable
+          : Stops function execution
+=> console.log() : Display output
+                 : Does not return the displayed value
+                 : Does not stop function execution
+
+20.can we return a string, number or array ?
+=> yes , A function can return different types of values, including strings , numbers , arrays and objects.
+Example:
+function getName() {
+   return "abc";
+}
+let name = getName();
+console.log(name);
+
+21.What happens if a function has no return statement ?
+=> it returns undefined by default.
+
+22.Can a function return another function ?
+=>Yes. A function can return another function.
+Example :
+function outer() {
+    return function() {
+       console.log("Hello");
+  };
+}
+
+let result = outer();
+result();
+
+23.can we return multiple values from a function ?
+=>Yes, We can return multiple values inside an array or object.
+Example :
+function getData() {
+   retrun ["abc" , 21 , "Surat" ];
+}
+console.log(getData());
+
+24.What is an early return ?
+=>An early return stops a function when a particular condition is met.
+Example : 
+function checkAge(age) {
+    if(age < 18) {
+       return "Not Allowed" ;
+    }
+       return "Allowed";
+}
+
+console.log(checkage(20));
+
+25.What is an arrow function ?
+=> An arrow function is a shorter way to write a function in javascript. It uses the => symbol.
+Example :
+const greet = () => {
+    console.log("Hello");
+};
+
+26.Which symbol is used in arrow function ?
+=> The => symbol.
+
+27.How do we write an arrow function with one parameter ?
+=> Example :
+const greet = name => {
+    console.log(name);
+}
+greet("hello");
+
+28.What is an implicit return ?
+=>An implicit return means returning a value without writing the return keyword.
+Example :
+const add = (a,b) => a + b;
+console.log(add(10,20));
+//Output:30
+
+29.What is an explicit return ?
+=> An explicit return means using the return keyword inside a function body.
+Example :
+const add = (a,b) => {
+   return a + b;
+}
+
+30.What is the difference between normal and arrow function ?
+=> Normal Function : Uses function keyword
+                   : Has its own this depending on how called
+                   : can be used as a constructor with new
+                   : Supports arguments object
+=> Arrow Function  : Uses =>
+                   : Inherits this from outer scope
+                   : Cannot be used as a constructor
+                   : Does not have its own arguments
+
+31.What is lexical this in arrow function ?
+=> arrow function do not create their own this.	They use this from the surrounding scope.
+
+32.Can we use an arrow function as a constructor ?
+=> No. Arrow functions cannot be called using the new keyword.
+
+33.can arrow functions have default parameters ?
+=> const greet = (name = "world") => {
+       console.log(name);
+   };
+   greet();
+
+34.When should we use arrow functions?
+=> We commonly use arrow functions for callbacks, array methods and short functions.
+
+35.What is an array ?
+=> An array is used to store multiple values in a single variable.
+Example : let fruits = ["Apple" , "Banana" , "Mango"];
+
+36.How do we create an array ?
+=>We create an array using square brackets [].
+
+37.What is an array index ?
+=> An index is the position of an element in an array. indexing starts from 0.
+Example :
+let fruits = ["Apple" , "Banana" , "Mango"];
+console.log(fruits[0]);
+//Output : Apple.
+
+38.How do we find the length of an array ?
+=> using the length property.
+Example : let fruits = ["Apple" , "Banana" , "Mango"];
+          console.log(fruits.length);
+
+39.can an array store different data types ?
+=> Yes 
+Example : let data = ["abc" , 22 , true];
+
+40.What is a nested array ?
+=> An array inside another array is called a nested array.
+Example :
+let numbers = [[10,20], [30,40]];
+
+41.Can we update array elements ?
+=>yes , using the index.
+Example : let fruits = ["Apple" , "Banana"];
+          fruits[1] = "Mango" ; 
+          console.log(fruits);
+//Output : ["Apple" , "Mango"]
+
+42.What is the difference between an array and a varible ?
+=> A variable generally stores one value , while an array can store multiple values.
