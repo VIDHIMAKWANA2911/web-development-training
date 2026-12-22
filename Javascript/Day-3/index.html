@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>    
+</body>
+</html>
+<script>
+// 1.What is an array ?
+// => An Array is used to store multiple values in a single variable.
+// Example:
+let fruits = ["Apple" , "Banana" , "Mango"]
+
+// 2.How do we create an array ?
+// =>We create an array using square brackets [].
+// Example:
+let number = [10,20,30];
+
+// 3.What is an array index ?
+// =>An index is the position of an element in an array.indexing starts from 0.
+// Example:
+let fruit2 = ["Apple" , "Banana" , "Mango"];
+console.log(fruit2[0]);
+//Output : Apple
+
+// 4.How do we find the length of an array ?
+// =>We use the length property to find the number of elements in an array.
+// Example :
+let fruit = ["Apple" , "Banana" , "Mango"];
+console.log(fruit.length);
+//Output : 3
+
+// 5.Can an any array store different data type ?
+// =>Yes , an array can store different data types.
+// Example:
+let data = ["abc" , 23 , true];
+
+// 6.What is a nested array ?
+// => An array inside another array is called a nested array.
+// Example :
+let numbers = [[10,20],[30,40]];
+
+// 7.Can we update array elements ?
+// =>yes , we can update array elements using their index.
+// Example:
+let veg = ["patoto" , "tamato"];
+veg[1] = "gavava" ; 
+console.log(veg);
+//Output:['patoto' , 'gavava']
+
+//8. What is the difference between an array and a variable?
+//=> Variable : Generally stores a single value.
+//=> Array : Stores multiple values in a single variable.
+
+//9. What is a multidimensional array ?
+//=> A multidimensional array that contains one or more arrays.
+//Example :
+let num = [[10,20] , [30,40]];
+
+//10.What is array destructuring ?
+//=> Array destructuring extraxts array values into separate variables.
+//Example:
+let color = ["red" , "green" , "white"];
+let [a,b,c] = color;
+console.log(b);
+//Output : green
+
+//11. What is the spread operator in arrays ?
+//=> The spread operator ... expands array elements into individual elements.
+//Example:
+let ab = [10,20];
+let ba = [...ab , 30 ,40];
+console.log(ba);
+//output:[10,20,30,40]
+
+
+//12.What is an array method ?
+//=> An array method is a built-in function used to perform operations on arrays.
+
+//13.Can we add elements to an array ?
+//=> Yes , we can add elements using methods like push() and unshift().
+
+//14.Can we remove elements from an array?
+//=> yes, we can remove elements using methods like pop() and shift().
+
+//15.What is the difference between an array and an object ?
+//=>Array: Stores multiple values using numeric indexes.
+//=>Object: Stores data using key-value pairs.
+
+//=======================Objects==========================//
+
+//16.What is an object in javascript ?
+//=>An object is a collection of properties stored in key-value pairs.
+//Example : 
+let student = {
+    name : "abc" , 
+    age : 23 ,
+    city : "ahmedabad"
+}
+
+//17.How do we create an object ?
+//=> We create an object using curly brackets {}.
+//Example :
+let person = {
+    name : "xyz" , 
+    age : 20
+};
+
+//18. what are properties in an object ?
+//=>Properties are key-value pairs that store information inside an object.
+//Example:
+let students = {
+    name: "ghf",
+    age : 23
+};
+// "name" & "age" are properties.
+
+//19.How do we access object properties ?
+//=> We can access object properties using dot notation or bracket notation.
+//Example:
+let stu = {
+    name : "opq",
+    age : 21
+};
+console.log(stu.name);
+console.log(stu["age"]);
+
+//20.How do we add a new property to an object ? 
+//=> we can add a new property using dot notation.
+//Example :
+let std = {
+    name : "def"
+};
+
+std.age = 23 ; 
+console.log(std);
+
+//21.How do we update object properties ?
+//=> We can update object properties using their keys.
+//Example:
+let abc = {
+    name : "raj",
+    age:21
+};
+
+abc.age = 23;
+console.log(abc.age);
+
+//22.how do we delete a property from an object ?
+//=> We use the delete keyword to remove a property.
+//Example:
+let req = {
+    name:"JKL",
+    age:23
+};
+delete student.age;
+console.log(student);
+
+//23.can an object contain different data types ?
+//=>Yes, an object can contain strings,numbers,booleans,arrays, functions and other objects.
+//Example:
+let persons = {
+      name:"raj",
+      age:23,
+      isActive:true,
+      skills:["HTML" , "CSS" , "JavaScript"]
+};
+
+//24.What is a nested object ?
+//=> An object inside another object is called a nested object.
+//Example:
+let obj = {
+    name : "raj",
+    address:{
+        city : "Surat",
+        state:"Gujarat"
+    }
+};
+
+//25.How do we access nested object properties?
+//=> We use multiple dot operators to access nested properties.
+//Example:
+console.log(obj.address.city);
+
+//26.what is object destructuring ?
+//=>Object destructuring extracts object properties into separate variables.
+//Example:
+let obj1 = {
+    name:"raj",
+    age:23
+};
+let {name , age} = obj1 ; 
+console.log(name);
+//Output : raj 
+
+//27.What is the spread operator in objects ?
+//=> The spread operator ... copies properties from one object into another object.
+//Example:
+let student2 = {
+     name : "opq",
+     age : 23
+};
+let newStudent = {...student2 , city: "Ahmedabad"};
+console.log(newStudent);
+
+//28.What is Object.keys() ?
+//=>Object.keys() returns an array containing all the property names of an object.
+//Example:
+let obj2 = {
+    name:"raj",
+    age:20 
+};
+console.log(Object.keys(obj2));
+//Output : ["name" , "age"]
+
+//29.What is Object.values() ?
+//=> Object.values() returns an array containing all the values of an object.
+//Example:
+let obj3 = {
+    name:"raj",
+    age:23
+};
+console.log(Object.values(obj3));
+//Output : ["raj" , 23]
+
+//30.What is Object.entries()?
+//=> Object.entries() returns an array containing key-value pairs of an object.
+//Example:
+let obj5 = {
+    name:"John",
+    age:23
+};
+console.log(Object.entries(student));
+
+//31.What is the difference between dot notation and bracket notation ? 
+//=>Dot Notation : 
+//Uses a dot (.) to access properties.
+//Example : students.name
+//Bracket Notation:
+//Example : student["name"]
+
+//32.What is the this keyword in an object ?
+//=>Yes , an object can contain another object as a property.
+
+//33.What is the this keyword in an object ?
+//=> The this keyword refers to the object that calls the method.
+//Example:
+let obj4 = {
+    name : "raj" ,
+    greet : function () {
+        console.log(this.name);
+    } 
+};
+obj4.greet();
+//Output : raj
+
+//34.What is an object method ?
+//=> A function stored inside an object is called an object method.
+//Example:
+let person1 = {
+    name : "edf" , 
+    greet : function() {
+        console.log("Hello");
+    }
+ };
+
+ person1.greet();
+
+
+//35.What is push() ?
+//=> Adds an element at the end of an array.
+// Example  : 
+let arr = [10,20];
+arr.push(30);
+console.log(arr);
+//Output : [10,20,30]
+
+//36.What is pop() ?
+//=>Removes the last element from an array.
+//Example:
+let arr2 = [10,20,30];
+arr2.pop();
+console.log(arr2);
+//Output : [10,20]
+
+//37.What is shift() ?
+//=> Removes the first element from an array.
+//Example:
+let arr3 = [10,20,30];
+arr3.shift();
+console.log(arr3);
+//Output:[20,30]
+
+//38.What is unshift() ?
+//=>Adds an element at the beginning of an array.
+//Example:
+let arr5 = [20,30];
+arr5.unshift(10);
+console.log(arr);
+//Output : [10,20,30]
+
+//39.What is map() ?
+//=> The map() method creates a new array by performing an operation on each element.
+let numbers2 = [1,2,3,4];
+let result = numbers2.map(num => num * 2);
+console.log(result);
+//Output:[2,4,6,8]
+
+//40.What is filter()?
+//=>The filter() method craetes a new array containing elements that match a condition.
+//Example:
+let numbers3 = [1,2,3,4,5,6];
+let result1 = numbers3.filter(num => num % 2 === 0);
+console.log(result1);
+//Output : [2,4,6]
+
+//41.What is forEach() ?
+//=>The forEach() method executes a fucntion for every array element.
+//Example:
+let numbers4 = [10,20,30];
+numbers.forEach(num => {
+    console.log(num);
+});
+
+// 42.What is includes() ?
+//=>Checks whether an array contains a particular element.It returns true or false.
+//Example:
+let fruit3 = ["Apple" , "Mango"];
+console.log(fruit3.includes("Mango"));
+//Output : true
+
+//43.What is indexOf() ?
+//=>Returns the index of a particular element.Returns -1 if the element is not found.
+//Example:
+let fruit4 = ["Apple" , "Mango" , "Banana"];
+console.log(fruit4.indexOf("Mango"));
+//Output : 1
+
+//44.What is slice() ?
+//=>Returns a selected portion of an array without changing the original array.
+//Example:
+let num1 = [10,20,30,40];
+console.log(num1.slice(1,3));
+//Output:[20,30]
+
+//45.What is splice()?
+//=> Adds,removes or replaces elements in an array. It changes the original array.
+//Example:
+let num2 = [10,20,30,40,50];
+num2.splice(1,1);
+console.log(num2);
+
+//46.What is find()?
+//=> Returns the first element that matches a condition.
+//Example:
+let num3 = [10,20,30,40];
+let result2 = num3.find(num => num > 20 );
+console.log(result);
+//Output:30 
+
+//47.What is reduce() ?
+//=> The reduce() method reduces all array elements into a single value.
+//Example:
+let num4 = [10,20,30];
+let total = num4.reduce((sum,num) => sum + num , 0);
+console.log(total);
+//Output : 60 
+
+//48.What is some() ?
+//=> Checks whether at least one array element matches a condition. Returns true or false.
+//Example:
+let num5 = [10,20,30];
+console.log(num5.some(num => num > 20));
+//Output : true
+
+//49.What is every()?
+//=> Checks whether all array elements match a condition. returns true or false.
+//Example:
+let num6 = [10,20,30];
+console.log(num6.every(num => num > 5));
+//Output : true
+
+//50.What is sort()?
+//=>Sorts the elements of an array.
+//Example:
+let num7 = [30,10,40,20];
+num7.sort((a,b) => a - b);
+console.log(num7);
+
+//51.What is reverse()?
+//=> Reverses the order of array elements.
+//Example:
+let num8 = [10,20,30,40];
+num8.reverse();
+console.log(num8);
+//Output : [40,30,20,10]
+
+//52.What is join()?
+//=> Converts array elements into a single string.
+//Example:
+let names = ["abc" , "def" , "ghi"];
+console.log(names.join(","));
+//Output : abc , def , ghi
+
+//53.What is concat()?
+//=> Combines two or more arrays into a new array.
+//Example:
+let ac = [10,20];
+let cb = [30,40];
+
+let results = ac.concat(cb);
+console.log(results);
+//Output: [10,20,30,40]
+
+//54.What is flat()?
+//=>Coverts nested arrays into a single-level array.
+//Example:
+let num9 = [10 , [20,30] , [40,50]];
+console.log(num9.flat());
+//Output : [10,20,30,40,50]
+
+//55.What is findindex()?
+//=>Returns the index of the first element that matches a condition. Returns -1 if not found.
+//Example:
+let numbers1 = [10,20,30,,40];
+console.log(numbers1.findIndex(num => num > 20));
+//Output : 2
+
+//56.What is the difference between map() and forEach()?
+//=> map(): Creates a new array.
+        //  Returns the new array.
+        //  Used to transform elements.
+//=> forEach() : Does not craete a new array.
+        //     : Returns undefined.
+        //     : Used to perform an action on each element.
+
+//57.What is the difference between filter() and find() ?
+//=> filter():
+// - Returns all matching elements in a new array.
+// - can return multiple elements.
+//=> find():
+// - Returns only the first matching element.
+// - Returns undefined if no element matches.
+
+//58.What is the difference between slice() and splice() ?
+//=> slice():
+// - Returns selected array elements.
+// - Does not change the original array.
+//=> splice():
+// - Adds , removes or replaces elements.
+// - Changes the original array.
+
+//59.What is the difference between push() and unshift() ?
+//=> push() : Adds elements at the end of an array.
+//=> unshift(): Adds elements at the beginning of an array.
+
+//60.What is the difference between pop() and shift() ?
+//=> pop() : Removes the last element.
+//=> shift():Removes the first element.
+
+// 61. What is the difference between some() and every()?
+// => some(): Checks whether at least one element matches a condition.
+// => every(): Checks whether all elements match a condition.
+
+// 62. What is the difference between == and ===?
+// => ==: Compares values after type conversion if needed.
+// => ===: Compares both value and data type without type conversion.
+
+// 63. What is the difference between a normal array and an object?
+// => Array:
+// - Stores multiple values.
+// - Uses numeric indexes.
+// - Created using [].
+// => Object:
+// - Stores data in key-value pairs.
+// - Uses property names.
+// - Created using {}.
+
+</script>
