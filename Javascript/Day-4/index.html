@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript Theory: DOM Selection, Traversal and Manipulation</h1>
+</body>
+</html>
+<script>
+//[Date:23/12/2026]
+//1.What is DOM ?
+//=>DOM stands for Document Object Model.
+//DOM is a structure created by the browser when an HTML page loads. JavaScript uses DOM to access and change HTML elements.
+//Example :
+//<h1 id="title">Hello World</h1>
+//<p>Welcome to JavaScript</p>
+//Using JavaScript , we can change the heading and paragraph.
+
+//2.DOM Selection
+//Definition:DOM Selection means selecting HTML elements using JavaScript.
+//There are five basic methods:
+
+//1.getElementById()
+//Selects an element using its ID.
+let heading = document.getElementById("title");
+
+//2.getElementsByClassName()
+//Selects elements using their class name.
+let box = document.getElementsByClassName("box");
+
+//3.getElementsByTagName()
+//Selects elements using their tag name.
+let para = document.getElementsByTagName("p");
+
+//4.querySelector()
+//Selects the first matching element using a CSS selector.
+let heading1 = document.querySelector(".title");
+
+//5.querySelectorAll()
+//Selects all matching elements using a CSS selector.
+let boxes = document.querySelectorAll(".box");
+
+//3.DOM Traversal
+//Definition: DOM Traversal means oving between HTML elements like parent,child and sibling elements.
+
+//Important methods and properties
+// 1. parentElement
+//Selects the parent element.
+let item = document.querySelector(".item");
+console.log(item.parentElement);
+
+// 2. children
+// Selects all child elements.
+let box1 = document.querySelector(".container");
+console.log(box1.children); 
+
+// 3.firstElementChild
+// Selects the first child element.
+console.log(box.firstElementChild);
+
+//4.lastElementChild
+// Selects the last child element.
+console.log(box.lastElementChild);
+
+//5.nextElementSibling
+//Selects the next sibling element.
+console.log(item.nextElementSibling);
+
+//6.previousElementSibling
+//Selects the previous sibling element.
+console.log(item.previousElementSibling);
+
+//4.DOM Manipulation
+//Definition : DOM Manipulation means changing HTML elements, text and styles using JavaScript.
+
+//Important methods and properties
+//1.innerHTML
+//Changes HTML content inside an element.
+document.getElementById("title").innerHTML = "<b>Hello</b>"
+
+//2.textContent
+//Changes the text content inside an element.
+document.getElementById("title").textContent = "Welcome";
+
+//3.style
+//Changes CSS styles using JavaScript.
+document.getElementById("title").style.color = "red";
+
+//4.createElement()
+//Creates a new HTML element.
+let para1 = document.createElement("p");
+
+//5.appendChild()
+//Adds a new element inside a parent element.
+let para2 = document.createElement("p");
+para2.textContent = "Hello World";
+document.body.appendChild(para);
+
+//6.remove()
+//Removes an HTML element.
+document.getElementById("title").remove();
+
+//7. classList.add()
+//adds a CSS class from an element.
+document.getElementById("title").classList.add("active");
+
+//8.classList.remove()
+//Removes a CSS class from an element.
+document.getElementById("title").classList.remove("active");
+
+//9.classList.toggle()
+//Adds or removes a CSS class.
+document.getElementById("title").classList.toggle("active");
+
+//5.Difference Between Selection , Traversal and Manipulation
+//Topic                                 Meaning
+//DOM Selection                   Selecting HTML elements
+//DOM Traversal                   Moving between HTML elements
+//DOM Manipulation                Changing HTML elements
+
+//6.Simple Practical Example
+//HTML:
+// <h2 id="title">Hello World</h2>
+//<button id="btn">Change Text </button>
+
+//Javascript:
+let heading4 = document.getElementById("title");
+let button = document.getElementById("btn");
+
+button.addEventListener("click",function() {
+    heading4.textContent = "Welcome to JavaScript";
+    heading.style.color = "blue" ; 
+});
+
+//When the user clicks the button, the heading text changes and its color becomes blue.
+
+//===========Question & Answer =====================//
+//1.What is DOM ?
+//=> DOM stands for Document Object Model.It allows JavaScript to access and change HTML elements.
+
+//2.What is DOM Selection ?
+//=> It is used to select HTML elements using JavaScript.
+
+//3.What is DOM Traversal ?
+//=> It is used to move between parent , child and sibling elements.
+
+//4.What is DOM Manipulation ?
+//=>It is used to change HTML content , elements and styles.
+
+//5.What is getElementById() ?
+//=>It selects an element using its ID.
+
+//6.What is querySelector()?
+//=>It selects the first element matching a CSS selector.
+
+//7.What is innerHTML?
+//=>It is used to get or change HTML content inside an element.
+
+//8.What is textContent?
+//=>It is used to get or change text content inside an element.
+
+//9.What is createtElement()?
+//=>It creates a new HTML element.
+
+//10.What is appendChild()?
+//=>It adds a child elements inside a parent element.
+
+//11.What is remove()?
+//=>It removes an HTML element from the page.
+
+//12.What is classList?
+//=>It is used to add, remove and toggle CSS classes.
+
+</script>
