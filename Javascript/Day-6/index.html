@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button id="btn">Click Me</button>
+
+    <div id="parent">
+        <button id="child">Click Me</button>
+    </div>
+
+    <a href="https://google.com" id="link">Google</a>
+
+    <ul id="list">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Banana</li>
+    </ul>
+
+    <form id="myForm">
+        <input type="text" id="name" placeholder="Enter Name">
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+
+</html>
+<script>
+    //===================== Browser Events and Event Handling=====================//
+    // 1. What are browser Evenet ?
+    // => A browser event is an action that happens in a web browser.Events can be triggered by the user or by the browser ifself.
+    // Example : 
+    // Clicking a button.
+    // Typing in an input field.
+    // Moving the mouse.
+    // Submitting a form.
+    // Loading a webpage.
+    // Pressing a keyboard key.
+
+    // Example :
+    //<button onclick="alert('Hello!')">Click Me</button>
+
+    //When the user clicks the button , an alert message appears.
+
+    // 2. What is Event Handling ?
+    // Event handling means responding to an event using JavaScript.
+    // JavaScript allows us to perform specific actions when an event occurs.
+
+    //Example :
+    // <button>Click Me</button>
+    let button = document.getElementById("btn");
+
+    button.addEventListener("click", function () {
+        alert("Button Clicked!");
+    });
+
+    //Explanation :
+    //getElementById() selects the button.
+    //addEventListener() attaches an event.
+    //click is the event name.
+    //The function runs when the button is clicked.
+
+    // 3. Types of Browser Events
+    // There are different types of browser events.
+
+    // A. Mouse Events
+    // Mouse events happen when the user interacts with the mouse.
+    // Event : click
+    // Meaning: When an element is clickd.
+    // Event : dblclick
+    // Meaning : When an element is double-clicked
+    // Event : mouseover
+    // Meaning : When the mouse moves over an element.
+    // Event : mouseout
+    // Meaning : When the mouse leaves an element
+    // Event : mousedown
+    // Meaning : When a mouse button is pressed
+    // Event : mouseup
+    // Meaning : When a mpuse button is released
+    // Event : mousemove
+    // Meaning : When the mouse moves
+
+    // Example:
+    let btn = document.getElementById("btn");
+    btn.addEventListener("click", function () {
+        console.log("Button clicked");
+    });
+
+    //B. Keyboard Events
+    // Keyboard events happen when the user presses or releases a keyboard key.
+
+    //Event : keydown
+    //Meaning : When a key is pressed
+    //Event : keyup
+    //Meaning : When a key is released
+    //Event : keypress
+    //Meaning : Old keyboard event; deprectaed
+
+    //Example : 
+    document.addEventListener("keydown", function (event) {
+        console.log("Key Pressed : ", event.key);
+    });
+
+    // Here , event.key tells us which key the user pressed.
+
+    //C.Form Events
+    let input = document.getElementById("name");
+    input.addEventListener("input", function () {
+        console.log(input.value);
+    });
+
+    //D.Window Events
+    // Window events are related to browser window activities.
+    // Event : load
+    // Meaning : When the page and its resources finish loading
+    // Event : resize
+    // Meaning : When browser window size changes
+    // Event : scroll
+    // Meaning : When the page is scrolled
+    // Event : beforeunload
+    // Meaning : Before the page is left or unloaded.
+
+    // Example : 
+    window.addEventListener("resize", function () {
+        console.log("Window resized");
+    });
+
+    //4.What is addEventListener()?
+    // addEventListener() is a JavaScript method used to attach an event to an HTML element.
+
+    //syntax:
+    // element.addEventListener("event" , function);
+
+    //Example : 
+    let button1 = document.getElementById("btn");
+
+    button1.addEventListener("click", function () {
+        document.body.style.backgroundColor = "lightblue";
+    });
+
+    // when the button is clicked, the background color chnages.
+
+    //Advantages:
+    //We can attach multiple events to one element.
+    //It keeps HTML and JavaScript separate.
+    //It makes code easier to manage.
+    //We can remove events when needed.
+
+    //5. What is the Event Object ?
+    // The event object contains information about an event.
+    // It is automatically passed to the event handler when an event occurs.
+    // Example : 
+    document.addEventListener("click", function (event) {
+        console.log(event);
+    });
+
+    // Common event object properties : 
+    // Property : event.type
+    // Meaning : returns event type
+    // Property : event.target
+    // Meaning : Returns the element that triggered the event
+    // Property : event.key
+    // Meaning : Returns the pressed keyboard key
+    // Property : event.clientX
+    // Meaning : Mouse X position in the browser
+    // Property : event.clientY
+    // Meaning : Mouse Y position in the browser
+    // Property : event.currentTarget
+    // Meaning : element whose handler is currently running
+
+    // Example : 
+    let button2 = document.getElementById("btn");
+
+    button2.addEventListener("click", function (event) {
+        console.log(event.type);
+        console.log(event.target);
+    });
+
+    //6.What is Event Bubbling ? 
+    // Event Bubbling means an event starts from the target element and moves upward to its parent elements.
+
+    //Example : 
+    // <div id="parent">
+    //     <button id="child">Click Me</button>     
+    //  </div>
+
+    document.getElementById("parent").addEventListener("click", function () {
+        console.log("Parent Clicked");
+    });
+
+    document.getElementById("child").addEventListener("click", function () {
+        console.log("Button Clicked");
+    });
+
+    // Output:
+    // Button Clicked
+    // Parent Clicked
+
+    // The event first runs on the button and then bubbles up to the parent.
+
+    // 7. What is Event Capturing ?
+    // Event capturing means an event travels from the outer parent element toward the target element.
+
+    // it is also called the capturing phase.
+    // Example :
+    parent.addEventListener("click", function () {
+        console.log("Parent Clicked");
+    }, true);
+
+    // The third argument true enables event capturing.
+    // Difference between bubbling and capturing :
+    // Event Bubbling : Child to parent
+    // Event Capturing : Parent to child
+    // Event Bubbling : Default event phase
+    // Event Capturing : Must be enabled
+    // Event Bubbling : Bottom to top
+    // Event Capturing : Top to Bottom
+
+    // 8. What is stopPropagation() ?
+    // => stopPropagation() is used to stop an event from moving to parent elements.
+    // Example :
+    let child = document.getElementById("child");
+    child.addEventListener("click", function (event) {
+        event.stopPropagation();
+        console.log("Button Clicked");
+    });
+
+    // Now, clicking the button will not trigger the parent's bubbling event handler.
+
+    // 9. What is preventDefault() ?
+    //=> preventDefault() stopes the browser's default action for an event.
+
+    // Example : 
+    // <a href="https://google.com" id="link">Google</a>
+
+    let link = document.getElementById("link");
+
+    link.addEventListener("click", function (event) {
+        event.preventDefault();
+        console.log("Link navigation stopped");
+    });
+
+    // The browser will not open Google when the link is clicked.
+
+    // Common uses:
+    // Stop form submission.
+    // Stop link navigation.
+    // Prevent default keyboard or mouse actions.
+
+    //10.What is Event Delegation ?
+    // Event delegation means adding one event listener to a parent element instead of adding separate listeners to every child.
+
+    // It works using event bubbling.
+    // Example:
+    // <ul id="list">
+    //    <li>Apple</li>
+    //    <li>Mango</li>
+    //    <li>Banana</li>
+    // </ul>
+
+    let list = document.getElementById("list");
+    list.addEventListener("click", function (event) {
+        if (event.target.tagName === "LI") {
+            console.log(event.target.textContent);
+        }
+    });
+
+    //Advantages:
+    // Reduces the number of event listeners.
+    // Makes code easier to manage.
+    // Works with dynamically added child elements.
+
+    // 11.What is removeEventListener() ?
+    // removeEventListener() removes an event listener from an element.
+    // Example : 
+    let button3 = document.getElementById("btn");
+    function showMessage() {
+        alert("Hello!");
+    }
+
+    button3.addEventListener("click", showMessage);
+
+    button3.addEventListener("click", showMessage);
+
+    // Note : The same function reference must be used when adding and removing the listener.
+
+    //12. What is DOMContentLoaded ?
+    // DOMContentLoaded is an event that runs when browser has finished parsing the HMTL document.
+    // Example :
+    document.addEventListener("DOMContentLoaded", function () {
+        console.log("HTML Loaded");
+    });
+
+    //It is useful when javaScript needs to access HTML elements safely.
+
+    // ==================== Client-Side Form Validation ====================//
+
+    //1. What is Form Validation ?
+    //=> Form validation means checking user input before submitting a form.
+    // It helps ensure that users enter correct and complete information.
+
+    // Example :
+    // Name should not be empty.
+    // Email should have a valid format.
+    // Password should meet minimum requirements.
+    // Phone number should contain the correct number of digits.
+
+    //2.What is client-Side Validation ?
+    // Client-side validation means checking form data in the user's browser sending it to the server.
+    // JavaScript and HTML are commonly used for client-side validation.
+
+    // Advantages :
+    // Gives quick error messages.
+    // improves user experience.
+    // Prevents many incorrect submissions.
+    // Reduces unnecessary server requests.
+
+    // important : Client-side validation alone is not secure. Server-side validation is also necessary because browser validation can be bypassed.
+
+    //3.Types of Form Validation
+    // There are two main types.
+    // A. HTML Form Validation attributes.
+    // Example :
+    // Attribute : required
+    // Meaning : Field cannot be empty
+    // Attribute : minlength
+    // Meaning : Minimum number of characters
+    // Attribute : maxlength
+    // Meaning : Maximum number of characters
+    // Attribute : min
+    // Meaning : Minimum numeric value
+    // Attribute : max 
+    // Meaning : Maximum numeric value
+    // Attribute : pattern
+    // Meaning : Checks a value against a pattern
+    // Attributes: type = "email"
+    // Meaning : Checks email format
+    // Attributes : type = "number"
+    // Meaning : Accepts numeric input
+
+    // Example :
+    // <form>
+    //     <input type = "text" required minlength="3">
+    //     <input type = "email" required >
+    //     <input type = "password" required minlength="8">
+    //     <button type="submit">Submit</button>
+    // </form>
+
+    // B. JavaScript Form Validation
+    // JavaScript allows us to create custom validation rules and error messages.
+
+    // Example:
+    // <form id="myForm">
+    //         <input type="text" id="name" placeholder="Enter Name">
+    //         <button type = "submit">Submit</button>
+    // </form>
+
+    let form = document.getElementById("myForm");
+
+    form.addEventListener("submit", function (event) {
+        let name = document.getElementById("name").value;
+
+        if (name === "") {
+            event.preventDefault();
+            alert("Please enter your name");
+        }
+    });
+
+
+    // 4.Common Form Validation Rules
+    // A. Required field Validation
+    //=> Checks Whether the input field is empty or not.
+    // if (name === ""){
+    //  alert("Name is required");
+    //  }
+
+    //B. Email Validation
+    // checks Whether the email address has a valid format.
+
+    let email = document.getElementById("email").value;
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email");
+    }
+
+    //C.Password Validation
+    // Checks whether the password meets the required length.
+    let password = document.getElementById("password").value;
+
+    if (password.length < 8) {
+        alert("Password must contain at least 8 characters");
+    }
+
+    //D.Confirm Password Validation
+    // Checks Whether the password and confirm password fields match.
+    if (password !== confirmPassword) {
+        alert("Password do not match");
+    }
+
+    //E.Mobile Number Validation
+    // Checks Whether a monile number contains exactly 10 digits.
+
+    let phone = document.getElementById("phone").value;
+
+    if (!/^[0-9]{10}$/.test(phone)) {
+        alert("Enter a valid 10-digit mobile number");
+    }
+
+    // 5.What is Regular Expression(RegEx)?
+    // A regular expression is a pattern used to search, match or validate text.
+    // It is commonly used for email, phone number and password validation.
+    //Example :
+    let pattern = /^[0-9]+$/;
+    console.log(pattern.test("12345"));
+
+    // true
+
+    // Common RegEx symbols :
+    // Symbol : ^
+    // Meaning : Start of string
+    // Symbol : $
+    // Meaning : End of string
+    // Symbol : +
+    // Meaning : One or more
+    // Symbol : *
+    // Meaning : Zero or more
+    // Symbol : ?
+    // Meaning : Zero or One
+    // Symbol : [0-9]
+    // Meaning : Any digit from 0 to 9
+    // Symbol : [a-z]
+    // Meaning : Lowercase letters
+    // Symbol : [A-Z]
+    // Meaning : Uppercase letters
+    // Symbol :{n}
+    // Meaning : Exactly n times
+    // Symbol : . 
+    // Meaning : Any character except line terminators
+
+    // 6. What is the test() method ?
+    // The test() method checks whether a string matches a regular expression.
+
+    // It returns either true or false.
+
+    // Example :
+    // let pattern = /^[0-9]+$/;
+    // console.log(pattern.test("123"));
+    // console.log(pattern.test("abc"));
+
+    //Output : 
+    // true
+    // false
+
+    // 7. What is the Constraint Validation API ?
+    // => The Constraint Validation API provides built-in browser methods and properties to check form validity.
+
+    // Important methods :
+    // Method : checkValidity()
+    // Meaning : Checks Whether a field or form is valid
+    // Method : reportValidity()
+    // Meaning : Checks validity and displays browser error messages
+    // Method : setCustomValidity()
+    // Meaning : Sets a custom validation error message
+
+    // Example : 
+    let email1 = document.getElementById("email");
+
+    if (!email1.checkVisibility()) {
+        email1.reportValidity();
+    }
+
+    // Custom error example :
+    let input1 = document.getElementById("name");
+    input1.setCustomValidity("Please enter your name");
+
+    // to clear the custom error:
+    input1.setCustomValidity("");
+
+    // 8. What is the difference between HTML and JavaScript Validation ?
+    //    HTML Validation
+    // => Uses HTML attributes
+    // => Easy to implement
+    // => Provides browser messages
+    // => Limited custom rules
+    // => Less code required
+    //    JavaScript Validation
+    // => Uses JavaScript code
+    // => More flexible
+    // => Can show custom messages
+    // => Supports complex rules
+    // => More control over validation
+
+    // 9. What is Real-Time Form Validation ?
+    // Real-time validation means checking user input while the user is typing or interacting with the form.
+
+    // it commonly uses the input , change and blur events.
+    // example :
+    let name = document.getElementById("name");
+    name.addEventListener("input", function () {
+        if (name.value.length < 3) {
+            console.log("Name must contain 3 characters");
+        } else {
+            console.log("Valid Name");
+        }
+    });
+
+    // 10. What is an Error Message in form Validation ?
+    // An error message informs users when their input is incorrect.
+    // Example :
+    // HTML
+    // <input type="text" id="name">
+    // <p id="error"></p>
+
+    //JavaScript 
+    // let name = document.getElementById("name");
+    // let error = document.getElementById("error");
+
+    // if(name.value === "") {
+    // error.textContent = "Name is required";
+    //  }
+
+    // we use textContent to display text inside an HTML element.
+
+    // 11. What is Form Reset ?
+    // Form reset means clearing all form fields and returning them to their initial values.
+
+    // Example :
+    // <form>
+    //      <input type="text" placeholder="Enter Name">
+    //      <button type="reset">Reset</button>
+    // </form>
+
+    // JavaScript Can also reset a form :
+    document.getElementById("myForm").reset();
+
+    // 12. What is FormData ?
+    // FormData is a JavaScript object used to collect form field values.
+
+    // Example :
+    // let form = document.getElementById("myForm");
+
+    // form.addEventListener("submit" , function(event) {
+    //  event.preventDefault();
+    //  let data = new FormData(form);
+    //  console.log(data.get("name"));
+    // });
+
+
+    //Here , the input must have name="name".
+    // FormData is useful when sending form data to a server using fetch().
+
+    //13.What is the Difference Between Client-Side and Server-Side Validation ?
+    //  Client-Side Validation
+    //=> Runs in the browser
+    //=> Uses HTML and Javascript
+    //=> Gives quick feedback
+    //=> Can be bypassed
+    //=> Improves user experience
+
+    // Server-Side Validation
+    //=>Runs on the server
+    //=>Uses PHP , Node.js , etc.
+    //=>Provides security checks
+    //=>Must validate received data independently
+    //=>Protects application data
+
+
+</script>
