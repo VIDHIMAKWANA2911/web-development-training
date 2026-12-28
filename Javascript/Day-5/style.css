@@ -1,0 +1,52 @@
+ img {
+      height: 100vh;
+      width: 100vw;
+      object-fit: cover;
+      position: relative;
+    }
+
+    h1 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      bottom: 10px;
+      left: 730px;
+      color: white;
+      font-size: 30px;
+    }
+
+    p {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      bottom: 40px;
+      font-size: 40px;
+      color: white;
+      left: 600px;
+    }
+
+    /* Style for the side buttons */
+    .side-buttons {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+    }
+
+    .side-buttons button {
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+
+    .side-buttons button:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
