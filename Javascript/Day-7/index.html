@@ -440,6 +440,226 @@ const add = (a, b) => a + b;
 //     .then(data => console.log(data))
 //     .catch(error => console.log(error.message));
 
+// ============================= Asynchronous JavaScript [30/12/2026]================//
+
+// 1. What is Synchronous JavaScript ?
+// Synchronous JavaScript executes code one line at a time.
+// Each statement waits for the previous statement to finish.
+
+// Example :
+// console.log("first");
+// console.log("Second");
+// console.log("Third");
+
+// Output :
+// first
+// Second
+// Third
+
+// 2. What is Asynchronous JavaScript ?
+// Asynchronous JavaScript allows certain operations to run without blocking the main JavaScript execution.
+
+// It is useful for tasks such as:
+// Fetching API data.
+// Timers.
+// Reading files.
+// Server requests.
+
+// Example :
+// console.log("First");
+
+// setTimeout(function() {
+//     console.log("Second");
+// },2000);
+
+// console.log("Third");
+
+//Output:
+// First
+// Third
+// Second
+
+// The timer callback runs later, without blocking the next console statement.
+
+//3. What is Callback Function ?
+// A callback is a function passed as an argument to another function and called later.
+
+// Example:
+
+// function greet(name , callback) {
+//     console.log("Hello" + name );
+//     callback() ;
+// }
+
+// function message() {
+//     console.log("Welcome!");
+// }
+
+// greet("Vidhi" , message);
+
+//Output :
+// Hello Vidhi
+// Welcome!
+
+// 4. What is Callback Hell?
+// Callback Hell happens when multiple nested callbacks make code difficult to read and maintain.
+
+// Example:
+// setTimeout(() => {
+//     console.log("Step 1");
+
+//     setTimeout(()=> {
+//         console.log("Step 2");
+
+//         setTimeout(() => {
+//             console.log("Step 3");
+//         }, 1000);
+
+//     } , 1000);
+
+// }, 1000);
+
+// 5. What is a Promise?
+// APromise is a JavaScript object that represents the future result of an asynchronous operation.
+
+// A Promise has three states :
+// 1. Pending - Operation is still running.
+// 2. Fulfilled - Operation completed successfully.
+// 3. Rejected - Operation failed.
+
+// Example :
+// let promise = new Promise((reslove, reject) => {
+//     let success = true;
+
+//     if(success) {
+//         reslove("Success!");
+//     }else {
+//         reject("Error !");
+//     }
+// });
+
+// promise
+//    .then(result => console.log(result))
+//    .catch(error => console.log(error));
+
+// 6. What are then(), catch() and finally() ?
+// Method                               Meaning
+// then()                            Handles a fulfilled Promise
+// catch()                           Handles a rejected Promise
+// finally()                         Runs when the Promise settles
+
+//Example :
+
+// fetch("https://jsonplaceholder.typicode.com/users")
+//      .then(response => response.json())
+//      .then(data => console.log(data))
+//      .catch(error => console.log(error))
+//      .finally(() => console.log("Request Completed"));
+
+
+// 7. What is async and await?
+// async and await are ES2017 features used to write asynchronous JavaScript in a cleaner way.
+// async makes a funciton return a Promise.
+// await pauses that async function until a Promise settles.
+
+// Example :
+// async function getUsers() {
+//     let response = await fetch(
+//         "https://jsonplaceholder.typicode.com/users"
+//     );
+    
+//     let data = await response.json();
+
+//     console.log(data);
+// }
+
+// getUsers();
+
+// 8. Error Handling with try...catch
+// try...catch is used to handle errors without stopping the entire application unexpectedly.
+
+// Example :
+// async function getUsers() {
+//         try {
+//             let response = await fetch(
+//                 "https://jsonplaceholder.typicode.com/users"
+//             );
+
+//             if(!response.ok) {
+//                 throw new Error("API Error");
+//             }
+
+//             let data = await response.json();
+//             console.log(data);
+
+//         }    catch(error){
+//             console.log(error.message);
+//         }
+// }
+
+// 9. What is Event Loop ?
+//=> The Event Loop is a mechanism that helps JavaScript handle asynchronous Operations.
+
+// It coordinates the execution of:
+// Call Stack
+// Web APIs (browser environment)
+// Callback Queue(task queue)
+// Microtask Queue
+
+// Simple working:
+//1. Synchronous code runs in the Call Stack.
+//2. Asynchronous operations are handled by browser APIs or other runtime facilities.
+//3. Promise callbacks enter the Microtask Queue.
+//4. Timer callbacks enter the Task Queue.
+//5. The Event Loop schedules queued callbacks when the Call Stack is empty , with microtasks processed befoore the next task.
+
+// Example :
+// console.log("Start");
+
+// setTimeout(() => {
+//     console.log("Timer");
+// },0);
+
+// Promise.resolve().then(() => {
+//     console.log("Promise");
+// });
+
+// console.log("End");
+
+// Output :
+// Start
+// End
+// Promise
+// Timer
+
+// 10. Difference Between Promise and Async/Await
+// Promise                                Async/Await
+// Uses then() and catch()             Uses async and await
+// Can use chained callbacks           Looks more like synchronous code
+// Useful for Promise handling         Easier to read complex async flows
+// Uses Promise object                 Built on Promises
+
+// 11. What is Promise.all()?
+//=> Promise.all() runs multiple Promises concurrently and fulfills when all of them fulfill.If one rejects, the returned Promise rejects.
+
+// Example:
+
+// let p1 = Promise.resolve("Apple");
+// let p2 = Promise.resolve("Mango");
+// let p3 = Promise.resolve("Banana");
+
+// Promise.all([p1,p2,p3])
+//     .then(result => console.log(result))
+//     .catch(error => console.log(error));
+
+// Output :
+// ["Apple" , "Mango" , "Banana"]
+
+// Other useful Promise Methods:
+// Promise.allSettled() - Waits for all Promises to settle.
+// Promise.race() - Settles with the first Promise to settle.
+// Promise.any() - Fulfills with the first fulfilled Promise.
+
 
 
 </script>
