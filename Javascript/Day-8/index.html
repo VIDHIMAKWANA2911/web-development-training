@@ -1,33 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+
+    <title>TaskFlow - To Do List</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
-    <h1>TO-DO list</h1>
-    <div class="todo">
-        <input type="text" id="taskinput" placeholder="Enter Your task">
 
-        <button onclick="addTask()">Add Task</button>
+    <div class="app-container">
 
-        <ul id="taskList"></ul>
+        <header class="header">
+            <div>
+                <h1><i class="fa-solid fa-list-check"></i> TaskFlow</h1>
+                <p>Organize your day, achieve your goals.</p>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <h2>My Tasks</h2>
+            <p>Stay focused and get things done!</p>
+        </section>
+
+        <!-- Add Task -->
+         
+        <section class="task-box">
+
+            <h3><i class="fa-solid fa-plus"></i> Add New Task</h3>
+
+            <div class="input-group">
+                <input type="text" id="taskInput"
+                    placeholder="What do you need to do?">
+
+                <button id="addBtn">
+                    <i class="fa-solid fa-plus"></i> Add Task
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="list-section">
+
+            <div class="list-heading">
+                <h3>My Task List</h3>
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+
+            <div id="taskList" class="task-list"></div>
+
+            <div id="emptyMessage" class="empty-message">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <h3>No tasks found</h3>
+                <p>Add a new task and start your day!</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with | TaskFlow</p> 
+        </footer>
+
     </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
-<script>
-    function addTask() {
-        let task = document.getElementById("taskinput").value;
-
-        let li = document.createElement("li");
-        li.innerText = task;
-
-        document.getElementById("taskList").appendChild(li);
-
-        document.getElementById("taskinput").value = "" ;
-
-    }
-
-</script>
