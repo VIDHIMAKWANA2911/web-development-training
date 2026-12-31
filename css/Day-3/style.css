@@ -1,4 +1,10 @@
+
+/* ================= GOOGLE FONTS ================= */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+/* ================= COMMON CSS ================= */
 
 * {
     margin: 0;
@@ -7,14 +13,18 @@
     text-decoration: none;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
 body {
     overflow-x: hidden;
     font-family: 'DM Sans', sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6,
-.logo,
-.footer-logo {
+.logo, .footer-logo {
     font-family: 'Cormorant Garamond', serif;
 }
 
@@ -23,13 +33,17 @@ input, select, textarea, button {
 }
 
 
+/* ================= HEADER SECTION ================= */
 
 .header {
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     background-color: #344e41;
-    padding: 10px 40px;
+    padding: 15px 40px;
+    position: relative;
+    z-index: 1000;
 }
 
 .logo {
@@ -38,21 +52,33 @@ input, select, textarea, button {
     font-weight: 700;
 }
 
+.logo span,
+.footer-logo span {
+    color: #d4a373;
+}
+
+
+/* Navigation */
+
 .navbar {
     display: flex;
     align-items: center;
+    gap: 5px;
 }
 
 .navbar a {
     color: antiquewhite;
     padding: 15px;
-    font-size: 17px;
+    font-size: 16px;
     transition: 0.3s ease;
 }
 
 .navbar a:hover {
     color: #d4a373;
 }
+
+
+/* Book Table Button */
 
 .header-btn {
     min-width: 150px;
@@ -61,11 +87,11 @@ input, select, textarea, button {
     align-items: center;
     justify-content: center;
     background-color: antiquewhite;
-    color: #344e41;
+    color: #344e41 !important;
     padding: 10px 20px;
     border: 2px solid antiquewhite;
     border-radius: 2px;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
@@ -74,11 +100,25 @@ input, select, textarea, button {
 
 .header-btn:hover {
     background-color: transparent;
-    color: antiquewhite;
+    color: antiquewhite !important;
 }
 
 
-/* HERO SECTION */
+/* Hamburger Menu */
+
+#menu-check {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: antiquewhite;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* ================= HERO SECTION ================= */
 
 .hero {
     min-height: 650px;
@@ -114,6 +154,7 @@ input, select, textarea, button {
 }
 
 @keyframes heroZoom {
+
     from {
         transform: scale(1);
     }
@@ -121,6 +162,7 @@ input, select, textarea, button {
     to {
         transform: scale(1.12);
     }
+
 }
 
 .hero-content {
@@ -159,7 +201,6 @@ input, select, textarea, button {
     font-size: 17px;
     font-weight: 600;
     cursor: pointer;
-    white-space: nowrap;
     transition: 0.3s ease;
 }
 
@@ -168,6 +209,9 @@ input, select, textarea, button {
     color: antiquewhite;
     transform: translateY(-4px);
 }
+
+
+/* ================= ABOUT SECTION ================= */
 
 .about {
     display: flex;
@@ -258,6 +302,8 @@ input, select, textarea, button {
 }
 
 
+/* ================= MENU SECTION ================= */
+
 .menu-section {
     padding: 90px 8%;
     background-color: #fffdf7;
@@ -304,7 +350,7 @@ input, select, textarea, button {
 .menu-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 12px 30px rgba(52, 78, 65, 0.15);
-    border: 1px solid #344e41;
+    border-color: #344e41;
 }
 
 .menu-image {
@@ -366,7 +412,8 @@ input, select, textarea, button {
     color: antiquewhite;
     padding: 10px 13px;
     border-radius: 3px;
-    font-size: 16px;
+    font-size: 14px;
+    transition: 0.3s ease;
 }
 
 .menu-bottom a:hover {
@@ -375,6 +422,9 @@ input, select, textarea, button {
     border: 1px solid #344e41;
     font-weight: bold;
 }
+
+
+/* ================= SERVICES SECTION ================= */
 
 .services {
     padding: 90px 8%;
@@ -419,7 +469,7 @@ input, select, textarea, button {
     text-align: center;
     padding: 40px 22px;
     border-radius: 12px;
-    transition: all 0.4s ease;
+    transition: 0.4s ease;
 }
 
 .service-card:hover {
@@ -452,6 +502,9 @@ input, select, textarea, button {
     font-size: 14px;
     line-height: 1.8;
 }
+
+
+/* ================= CONTACT SECTION ================= */
 
 .contact {
     padding: 90px 8%;
@@ -553,6 +606,8 @@ input, select, textarea, button {
 }
 
 
+/* Contact Form */
+
 .contact-form {
     padding: 40px;
     background: rgba(255, 255, 255, 0.55);
@@ -587,7 +642,6 @@ input, select, textarea, button {
     outline: none;
     background-color: #fffdf7;
     color: #344e41;
-    font-family: 'DM Sans', sans-serif;
     font-size: 14px;
 }
 
@@ -611,14 +665,15 @@ input, select, textarea, button {
     cursor: pointer;
     border-radius: 5px;
     transition: 0.3s;
-    font-family: 'DM Sans', sans-serif;
 }
 
 .contact-form button:hover {
     background-color: #fff;
-    border: 1px solid #344e41;
     color: #344e41;
 }
+
+
+/* ================= FOOTER SECTION ================= */
 
 .footer {
     background-color: #26382f;
@@ -637,10 +692,6 @@ input, select, textarea, button {
     color: antiquewhite;
     font-size: 32px;
     font-weight: 700;
-}
-
-.footer-logo span {
-    color: #d4a373;
 }
 
 .footer-about p {
@@ -676,7 +727,7 @@ input, select, textarea, button {
 }
 
 
-/* Social Icons */
+/* Footer Social Icons */
 
 .footer-social {
     display: flex;
@@ -734,13 +785,15 @@ input, select, textarea, button {
 }
 
 
+/* Footer Bottom */
+
 .footer-bottom {
     border-top: 1px solid rgba(255, 255, 255, 0.15);
     padding: 22px 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 15px;
+    text-align: center;
 }
 
 .footer-bottom p {
@@ -748,17 +801,13 @@ input, select, textarea, button {
     font-size: 14px;
 }
 
-.footer-bottom i {
-    color: #d4a373;
-}
 
-
-/* Tablet responsive*/
+/* ================= TABLET RESPONSIVE ================= */
 
 @media (max-width: 1024px) {
 
     .header {
-        padding: 10px 25px;
+        padding: 15px 25px;
     }
 
     .logo {
@@ -767,12 +816,12 @@ input, select, textarea, button {
 
     .navbar a {
         padding: 10px;
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .header-btn {
         min-width: 120px;
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .hero-content h1 {
@@ -788,10 +837,7 @@ input, select, textarea, button {
         font-size: 34px;
     }
 
-    .menu-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+    .menu-container,
     .services-container {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -808,39 +854,74 @@ input, select, textarea, button {
         grid-template-columns: repeat(2, 1fr);
         gap: 30px;
     }
+
 }
 
 
-/* Mobile Responsive */
+/* ================= MOBILE RESPONSIVE ================= */
 
 @media (max-width: 767px) {
+
+    /* Header */
+
     .header {
         padding: 15px 20px;
         flex-wrap: wrap;
-        gap: 15px;
+        gap: 0;
     }
 
     .logo {
         font-size: 25px;
     }
 
+    /* Show Hamburger */
+
+    .menu-icon {
+        display: block;
+    }
+
+    /* Hide Navbar by Default */
+
     .navbar {
+        display: none;
         width: 100%;
         flex-direction: column;
         align-items: flex-start;
-        gap: 5px;
+        gap: 8px;
+        padding: 20px 0 5px;
+        margin-top: 15px;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* Open Menu on Checkbox Click */
+
+    #menu-check:checked ~ .navbar {
+        display: flex;
+    }
+
+    /* Change Bars to Cross */
+
+    #menu-check:checked + .menu-icon i::before {
+        content: "\f00d";
     }
 
     .navbar a {
-        padding: 8px 0;
+        width: 100%;
+        padding: 10px 0;
         font-size: 15px;
     }
 
-    .header-btn {
+    .navbar .header-btn {
+        width: auto;
         min-width: 120px;
         height: 40px;
-        font-size: 14px;
+        padding: 10px 18px;
+        margin: 10px 0 0;
+        justify-content: center;
     }
+
+
+    /* Hero */
 
     .hero {
         min-height: 500px;
@@ -859,6 +940,9 @@ input, select, textarea, button {
         font-size: 12px;
         letter-spacing: 3px;
     }
+
+
+    /* About */
 
     .about {
         flex-direction: column;
@@ -887,6 +971,9 @@ input, select, textarea, button {
         font-size: 26px;
     }
 
+
+    /* Menu */
+
     .menu-section {
         padding: 60px 20px;
     }
@@ -905,6 +992,9 @@ input, select, textarea, button {
         height: 230px;
     }
 
+
+    /* Services */
+
     .services {
         padding: 60px 20px;
     }
@@ -919,6 +1009,7 @@ input, select, textarea, button {
     }
 
 
+    /* Contact */
 
     .contact {
         padding: 60px 20px;
@@ -943,6 +1034,7 @@ input, select, textarea, button {
         gap: 18px;
     }
 
+
     /* Footer */
 
     .footer {
@@ -958,12 +1050,39 @@ input, select, textarea, button {
         font-size: 28px;
     }
 
-    .footer-bottom {
-        text-align: center;
-        flex-wrap: wrap;
-    }
-
     .footer-bottom p {
         font-size: 12px;
     }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content span {
+        letter-spacing: 2px;
+    }
+
+    .about-info {
+        gap: 20px;
+    }
+
+    .menu-content {
+        padding: 15px;
+    }
+
 }
